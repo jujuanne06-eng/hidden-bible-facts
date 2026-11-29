@@ -77,13 +77,13 @@
     "saint-thomas-aquinas",
     "the-persecution-under-nero",
     "the-binding-of-isaac",
-    "baptism"
+    "baptism",
+    "advent",
+    "the-word-bible",
+    "mary-the-mother-of-jesus"
   ],
   "slots": {
     "en": {
-      "2026-11-21 17:00": "nazareth",
-      "2026-11-21 21:30": "jezebel",
-      "2026-11-21 02:00": "the-annunciation",
       "2026-11-22 17:00": "mount-ararat",
       "2026-11-22 21:30": "the-archangel-michael",
       "2026-11-22 02:00": "lazarus",
@@ -104,34 +104,13 @@
       "2026-11-27 02:00": "saint-thomas-aquinas",
       "2026-11-28 17:00": "the-persecution-under-nero",
       "2026-11-28 21:30": "the-binding-of-isaac",
-      "2026-11-28 02:00": "baptism"
+      "2026-11-28 02:00": "baptism",
+      "2026-11-29 17:00": "advent",
+      "2026-11-29 21:30": "the-word-bible",
+      "2026-11-29 02:00": "mary-the-mother-of-jesus"
     }
   },
   "posts": [
-    {
-      "id": "6afe723c567457dc2977fc5e",
-      "lang": "en",
-      "topic": "the-vatican",
-      "title": "the Vatican",
-      "when": "2026-11-19T16:48:00",
-      "checked": true
-    },
-    {
-      "id": "6afe73746f43b7e872c59628",
-      "lang": "en",
-      "topic": "john-the-baptist",
-      "title": "John the Baptist",
-      "when": "2026-11-19T20:58:00",
-      "checked": true
-    },
-    {
-      "id": "6afe74a09537dfd6ba79bcaf",
-      "lang": "en",
-      "topic": "the-leviathan",
-      "title": "the Leviathan",
-      "when": "2026-11-20T01:52:00",
-      "checked": true
-    },
     {
       "id": "6affbdf236675da84c6f169a",
       "lang": "en",
@@ -329,21 +308,45 @@
       "lang": "en",
       "topic": "the-persecution-under-nero",
       "title": "the persecution under Nero",
-      "when": "2026-11-28T17:16:00"
+      "when": "2026-11-28T17:16:00",
+      "checked": true
     },
     {
       "id": "6b0a4c3da02652264ee4a3b1",
       "lang": "en",
       "topic": "the-binding-of-isaac",
       "title": "the binding of Isaac",
-      "when": "2026-11-28T21:24:00"
+      "when": "2026-11-28T21:24:00",
+      "checked": true
     },
     {
       "id": "6b0a4d7ee4d5ce9eeb03cdd8",
       "lang": "en",
       "topic": "baptism",
       "title": "baptism",
-      "when": "2026-11-29T01:52:00"
+      "when": "2026-11-29T01:52:00",
+      "checked": true
+    },
+    {
+      "id": "6b0b9b77a0d67ed4831f791f",
+      "lang": "en",
+      "topic": "advent",
+      "title": "Advent",
+      "when": "2026-11-29T16:26:00"
+    },
+    {
+      "id": "6b0b9c9e62ba74541acf2e5a",
+      "lang": "en",
+      "topic": "the-word-bible",
+      "title": "the word Bible",
+      "when": "2026-11-29T21:31:00"
+    },
+    {
+      "id": "6b0b9db85207003301e5cc1e",
+      "lang": "en",
+      "topic": "mary-the-mother-of-jesus",
+      "title": "Mary the mother of Jesus",
+      "when": "2026-11-30T02:29:00"
     }
   ]
 }
