@@ -80,13 +80,13 @@
     "baptism",
     "advent",
     "the-word-bible",
-    "mary-the-mother-of-jesus"
+    "mary-the-mother-of-jesus",
+    "the-advent-wreath",
+    "cain",
+    "westminster-abbey"
   ],
   "slots": {
     "en": {
-      "2026-11-22 17:00": "mount-ararat",
-      "2026-11-22 21:30": "the-archangel-michael",
-      "2026-11-22 02:00": "lazarus",
       "2026-11-23 17:00": "the-creation-story",
       "2026-11-23 21:30": "saint-christopher",
       "2026-11-23 02:00": "golgotha",
@@ -107,34 +107,13 @@
       "2026-11-28 02:00": "baptism",
       "2026-11-29 17:00": "advent",
       "2026-11-29 21:30": "the-word-bible",
-      "2026-11-29 02:00": "mary-the-mother-of-jesus"
+      "2026-11-29 02:00": "mary-the-mother-of-jesus",
+      "2026-11-30 17:00": "the-advent-wreath",
+      "2026-11-30 21:30": "cain",
+      "2026-11-30 02:00": "westminster-abbey"
     }
   },
   "posts": [
-    {
-      "id": "6affbdf236675da84c6f169a",
-      "lang": "en",
-      "topic": "the-word-amen",
-      "title": "the word Amen",
-      "when": "2026-11-20T17:14:00",
-      "checked": true
-    },
-    {
-      "id": "6affbf1b8c46328b7e26b557",
-      "lang": "en",
-      "topic": "esther",
-      "title": "Esther",
-      "when": "2026-11-20T20:59:00",
-      "checked": true
-    },
-    {
-      "id": "6affc0a2aedec0e1cd43daf5",
-      "lang": "en",
-      "topic": "the-swiss-guard",
-      "title": "the Swiss Guard",
-      "when": "2026-11-21T02:02:00",
-      "checked": true
-    },
     {
       "id": "6b010e4aa4b4558b2d0e695a",
       "lang": "en",
@@ -332,21 +311,45 @@
       "lang": "en",
       "topic": "advent",
       "title": "Advent",
-      "when": "2026-11-29T16:26:00"
+      "when": "2026-11-29T16:26:00",
+      "checked": true
     },
     {
       "id": "6b0b9c9e62ba74541acf2e5a",
       "lang": "en",
       "topic": "the-word-bible",
       "title": "the word Bible",
-      "when": "2026-11-29T21:31:00"
+      "when": "2026-11-29T21:31:00",
+      "checked": true
     },
     {
       "id": "6b0b9db85207003301e5cc1e",
       "lang": "en",
       "topic": "mary-the-mother-of-jesus",
       "title": "Mary the mother of Jesus",
-      "when": "2026-11-30T02:29:00"
+      "when": "2026-11-30T02:29:00",
+      "checked": true
+    },
+    {
+      "id": "6b0cf0ba3080376a90904ed5",
+      "lang": "en",
+      "topic": "the-advent-wreath",
+      "title": "the Advent wreath",
+      "when": "2026-11-30T17:19:00"
+    },
+    {
+      "id": "6b0cf1f926bddb787215eb26",
+      "lang": "en",
+      "topic": "cain",
+      "title": "Cain",
+      "when": "2026-11-30T21:41:00"
+    },
+    {
+      "id": "6b0cf35526bddb787215ee65",
+      "lang": "en",
+      "topic": "westminster-abbey",
+      "title": "Westminster Abbey",
+      "when": "2026-12-01T01:43:00"
     }
   ]
 }
