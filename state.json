@@ -83,13 +83,13 @@
     "mary-the-mother-of-jesus",
     "the-advent-wreath",
     "cain",
-    "westminster-abbey"
+    "westminster-abbey",
+    "the-dead-sea",
+    "the-book-of-leviticus",
+    "saint-teresa-of-avila"
   ],
   "slots": {
     "en": {
-      "2026-11-23 17:00": "the-creation-story",
-      "2026-11-23 21:30": "saint-christopher",
-      "2026-11-23 02:00": "golgotha",
       "2026-11-24 17:00": "the-book-of-genesis",
       "2026-11-24 21:30": "adam",
       "2026-11-24 02:00": "saint-benedict",
@@ -110,34 +110,13 @@
       "2026-11-29 02:00": "mary-the-mother-of-jesus",
       "2026-11-30 17:00": "the-advent-wreath",
       "2026-11-30 21:30": "cain",
-      "2026-11-30 02:00": "westminster-abbey"
+      "2026-11-30 02:00": "westminster-abbey",
+      "2026-12-01 17:00": "the-dead-sea",
+      "2026-12-01 21:30": "the-book-of-leviticus",
+      "2026-12-01 02:00": "saint-teresa-of-avila"
     }
   },
   "posts": [
-    {
-      "id": "6b010e4aa4b4558b2d0e695a",
-      "lang": "en",
-      "topic": "nazareth",
-      "title": "Nazareth",
-      "when": "2026-11-21T16:25:00",
-      "checked": true
-    },
-    {
-      "id": "6b010f8accb96af41cc2f88c",
-      "lang": "en",
-      "topic": "jezebel",
-      "title": "Jezebel",
-      "when": "2026-11-21T21:19:00",
-      "checked": true
-    },
-    {
-      "id": "6b0110c3d7f7fb61acda63ee",
-      "lang": "en",
-      "topic": "the-annunciation",
-      "title": "the Annunciation",
-      "when": "2026-11-22T01:47:00",
-      "checked": true
-    },
     {
       "id": "6b026116975722cfdc91a5ad",
       "lang": "en",
@@ -335,21 +314,45 @@
       "lang": "en",
       "topic": "the-advent-wreath",
       "title": "the Advent wreath",
-      "when": "2026-11-30T17:19:00"
+      "when": "2026-11-30T17:19:00",
+      "checked": true
     },
     {
       "id": "6b0cf1f926bddb787215eb26",
       "lang": "en",
       "topic": "cain",
       "title": "Cain",
-      "when": "2026-11-30T21:41:00"
+      "when": "2026-11-30T21:41:00",
+      "checked": true
     },
     {
       "id": "6b0cf35526bddb787215ee65",
       "lang": "en",
       "topic": "westminster-abbey",
       "title": "Westminster Abbey",
-      "when": "2026-12-01T01:43:00"
+      "when": "2026-12-01T01:43:00",
+      "checked": true
+    },
+    {
+      "id": "6b0f2aa626c927ad4216cc1c",
+      "lang": "en",
+      "topic": "the-dead-sea",
+      "title": "the Dead Sea",
+      "when": "2026-12-01T21:30:00"
+    },
+    {
+      "id": "6b0f2bf7941ed131e41544f3",
+      "lang": "en",
+      "topic": "the-book-of-leviticus",
+      "title": "the Book of Leviticus",
+      "when": "2026-12-01T23:30:00"
+    },
+    {
+      "id": "6b0f2d5e32b8421f5a80af2f",
+      "lang": "en",
+      "topic": "saint-teresa-of-avila",
+      "title": "Saint Teresa of Avila",
+      "when": "2026-12-02T02:09:00"
     }
   ]
 }
