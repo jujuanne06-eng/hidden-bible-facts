@@ -89,16 +89,13 @@
     "saint-teresa-of-avila",
     "constantine-the-great",
     "jacobs-ladder",
-    "abel"
+    "abel",
+    "joseph-of-nazareth",
+    "mother-teresa",
+    "the-crucifix"
   ],
   "slots": {
     "en": {
-      "2026-11-24 17:00": "the-book-of-genesis",
-      "2026-11-24 21:30": "adam",
-      "2026-11-24 02:00": "saint-benedict",
-      "2026-11-25 17:00": "the-first-christians",
-      "2026-11-25 21:30": "the-forbidden-fruit",
-      "2026-11-25 02:00": "jesus",
       "2026-11-26 17:00": "saint-peters-basilica",
       "2026-11-26 21:30": "the-jordan-river",
       "2026-11-26 02:00": "the-book-of-exodus",
@@ -119,34 +116,13 @@
       "2026-12-01 02:00": "saint-teresa-of-avila",
       "2026-12-02 17:00": "constantine-the-great",
       "2026-12-02 21:30": "jacobs-ladder",
-      "2026-12-02 02:00": "abel"
+      "2026-12-02 02:00": "abel",
+      "2026-12-03 17:00": "joseph-of-nazareth",
+      "2026-12-03 21:30": "mother-teresa",
+      "2026-12-03 02:00": "the-crucifix"
     }
   },
   "posts": [
-    {
-      "id": "6b03b3e2ed34b02d13b24f3a",
-      "lang": "en",
-      "topic": "the-creation-story",
-      "title": "the creation story",
-      "when": "2026-11-23T16:49:00",
-      "checked": true
-    },
-    {
-      "id": "6b03b52900b734e50649b719",
-      "lang": "en",
-      "topic": "saint-christopher",
-      "title": "Saint Christopher",
-      "when": "2026-11-23T21:45:00",
-      "checked": true
-    },
-    {
-      "id": "6b03b6440349af91277c245f",
-      "lang": "en",
-      "topic": "golgotha",
-      "title": "Golgotha",
-      "when": "2026-11-24T02:21:00",
-      "checked": true
-    },
     {
       "id": "6b050851911cc630399a5cd1",
       "lang": "en",
@@ -336,21 +312,24 @@
       "lang": "en",
       "topic": "saint-teresa-of-avila",
       "title": "Saint Teresa of Avila",
-      "when": "2026-12-02T02:09:00"
+      "when": "2026-12-02T02:09:00",
+      "checked": true
     },
     {
       "id": "6b0f57d4be0c329f2f118361",
       "lang": "en",
       "topic": "constantine-the-great",
       "title": "Constantine the Great",
-      "when": "2026-12-02T17:22:00"
+      "when": "2026-12-02T17:22:00",
+      "checked": true
     },
     {
       "id": "6b0f596a20b1d5015340af88",
       "lang": "en",
       "topic": "jacobs-ladder",
       "title": "Jacob's ladder",
-      "when": "2026-12-02T21:55:00"
+      "when": "2026-12-02T21:55:00",
+      "checked": true
     },
     {
       "id": "6b0f5b001ad0e4aa3ad38a86",
@@ -358,6 +337,27 @@
       "topic": "abel",
       "title": "Abel",
       "when": "2026-12-03T01:52:00"
+    },
+    {
+      "id": "6b10bf68de755017aba225d8",
+      "lang": "en",
+      "topic": "joseph-of-nazareth",
+      "title": "Joseph of Nazareth",
+      "when": "2026-12-03T17:27:00"
+    },
+    {
+      "id": "6b10c0f4352329669a168e44",
+      "lang": "en",
+      "topic": "mother-teresa",
+      "title": "Mother Teresa",
+      "when": "2026-12-03T21:47:00"
+    },
+    {
+      "id": "6b10c239fc8f48e8bcc0f15b",
+      "lang": "en",
+      "topic": "the-crucifix",
+      "title": "the crucifix",
+      "when": "2026-12-04T01:59:00"
     }
   ]
 }
