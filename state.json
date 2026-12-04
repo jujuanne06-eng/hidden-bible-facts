@@ -92,13 +92,13 @@
     "abel",
     "joseph-of-nazareth",
     "mother-teresa",
-    "the-crucifix"
+    "the-crucifix",
+    "canterbury-cathedral",
+    "seth",
+    "babylon"
   ],
   "slots": {
     "en": {
-      "2026-11-26 17:00": "saint-peters-basilica",
-      "2026-11-26 21:30": "the-jordan-river",
-      "2026-11-26 02:00": "the-book-of-exodus",
       "2026-11-27 17:00": "the-cross",
       "2026-11-27 21:30": "eve",
       "2026-11-27 02:00": "saint-thomas-aquinas",
@@ -119,34 +119,13 @@
       "2026-12-02 02:00": "abel",
       "2026-12-03 17:00": "joseph-of-nazareth",
       "2026-12-03 21:30": "mother-teresa",
-      "2026-12-03 02:00": "the-crucifix"
+      "2026-12-03 02:00": "the-crucifix",
+      "2026-12-04 17:00": "canterbury-cathedral",
+      "2026-12-04 21:30": "seth",
+      "2026-12-04 02:00": "babylon"
     }
   },
   "posts": [
-    {
-      "id": "6b050851911cc630399a5cd1",
-      "lang": "en",
-      "topic": "the-book-of-genesis",
-      "title": "the Book of Genesis",
-      "when": "2026-11-24T16:48:00",
-      "checked": true
-    },
-    {
-      "id": "6b05099fb6aee93a10bfcddc",
-      "lang": "en",
-      "topic": "adam",
-      "title": "Adam",
-      "when": "2026-11-24T21:33:00",
-      "checked": true
-    },
-    {
-      "id": "6b050a8371ae3d3a6350a747",
-      "lang": "en",
-      "topic": "saint-benedict",
-      "title": "Saint Benedict",
-      "when": "2026-11-25T02:11:00",
-      "checked": true
-    },
     {
       "id": "6b06581e698cfb4bc845e78e",
       "lang": "en",
@@ -344,21 +323,45 @@
       "lang": "en",
       "topic": "joseph-of-nazareth",
       "title": "Joseph of Nazareth",
-      "when": "2026-12-03T17:27:00"
+      "when": "2026-12-03T17:27:00",
+      "checked": true
     },
     {
       "id": "6b10c0f4352329669a168e44",
       "lang": "en",
       "topic": "mother-teresa",
       "title": "Mother Teresa",
-      "when": "2026-12-03T21:47:00"
+      "when": "2026-12-03T21:47:00",
+      "checked": true
     },
     {
       "id": "6b10c239fc8f48e8bcc0f15b",
       "lang": "en",
       "topic": "the-crucifix",
       "title": "the crucifix",
-      "when": "2026-12-04T01:59:00"
+      "when": "2026-12-04T01:59:00",
+      "checked": true
+    },
+    {
+      "id": "6b1235f7717491c91b023dad",
+      "lang": "en",
+      "topic": "canterbury-cathedral",
+      "title": "Canterbury Cathedral",
+      "when": "2026-12-04T16:50:00"
+    },
+    {
+      "id": "6b12379b5534efc58c746588",
+      "lang": "en",
+      "topic": "seth",
+      "title": "Seth",
+      "when": "2026-12-04T20:59:00"
+    },
+    {
+      "id": "6b123953d6b9cef4f5a55f53",
+      "lang": "en",
+      "topic": "babylon",
+      "title": "Babylon",
+      "when": "2026-12-05T02:15:00"
     }
   ]
 }
