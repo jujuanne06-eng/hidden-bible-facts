@@ -95,13 +95,13 @@
     "the-crucifix",
     "canterbury-cathedral",
     "seth",
-    "babylon"
+    "babylon",
+    "the-edict-of-milan",
+    "the-book-of-numbers",
+    "josephs-coat-of-many-colors"
   ],
   "slots": {
     "en": {
-      "2026-11-27 17:00": "the-cross",
-      "2026-11-27 21:30": "eve",
-      "2026-11-27 02:00": "saint-thomas-aquinas",
       "2026-11-28 17:00": "the-persecution-under-nero",
       "2026-11-28 21:30": "the-binding-of-isaac",
       "2026-11-28 02:00": "baptism",
@@ -122,34 +122,13 @@
       "2026-12-03 02:00": "the-crucifix",
       "2026-12-04 17:00": "canterbury-cathedral",
       "2026-12-04 21:30": "seth",
-      "2026-12-04 02:00": "babylon"
+      "2026-12-04 02:00": "babylon",
+      "2026-12-05 17:00": "the-edict-of-milan",
+      "2026-12-05 21:30": "the-book-of-numbers",
+      "2026-12-05 02:00": "josephs-coat-of-many-colors"
     }
   },
   "posts": [
-    {
-      "id": "6b06581e698cfb4bc845e78e",
-      "lang": "en",
-      "topic": "the-first-christians",
-      "title": "the first Christians",
-      "when": "2026-11-25T16:53:00",
-      "checked": true
-    },
-    {
-      "id": "6b06594fd98c30f8648df2df",
-      "lang": "en",
-      "topic": "the-forbidden-fruit",
-      "title": "the forbidden fruit",
-      "when": "2026-11-25T21:53:00",
-      "checked": true
-    },
-    {
-      "id": "6b065a85962942762fa05073",
-      "lang": "en",
-      "topic": "jesus",
-      "title": "Jesus",
-      "when": "2026-11-26T01:48:00",
-      "checked": true
-    },
     {
       "id": "6b07a8dfa81808b909278fab",
       "lang": "en",
@@ -347,21 +326,45 @@
       "lang": "en",
       "topic": "canterbury-cathedral",
       "title": "Canterbury Cathedral",
-      "when": "2026-12-04T16:50:00"
+      "when": "2026-12-04T16:50:00",
+      "checked": true
     },
     {
       "id": "6b12379b5534efc58c746588",
       "lang": "en",
       "topic": "seth",
       "title": "Seth",
-      "when": "2026-12-04T20:59:00"
+      "when": "2026-12-04T20:59:00",
+      "checked": true
     },
     {
       "id": "6b123953d6b9cef4f5a55f53",
       "lang": "en",
       "topic": "babylon",
       "title": "Babylon",
-      "when": "2026-12-05T02:15:00"
+      "when": "2026-12-05T02:15:00",
+      "checked": true
+    },
+    {
+      "id": "6b13f0613a1e3eb4e4712b2a",
+      "lang": "en",
+      "topic": "the-edict-of-milan",
+      "title": "the Edict of Milan",
+      "when": "2026-12-05T17:08:00"
+    },
+    {
+      "id": "6b13f18653c0230dbbbafe24",
+      "lang": "en",
+      "topic": "the-book-of-numbers",
+      "title": "the Book of Numbers",
+      "when": "2026-12-05T21:30:00"
+    },
+    {
+      "id": "6b13f290a8afd55a9e0f703f",
+      "lang": "en",
+      "topic": "josephs-coat-of-many-colors",
+      "title": "Joseph's coat of many colors",
+      "when": "2026-12-06T01:50:00"
     }
   ]
 }
