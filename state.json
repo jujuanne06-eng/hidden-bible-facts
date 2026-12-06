@@ -98,13 +98,13 @@
     "babylon",
     "the-edict-of-milan",
     "the-book-of-numbers",
-    "josephs-coat-of-many-colors"
+    "josephs-coat-of-many-colors",
+    "saint-nicholas",
+    "enoch",
+    "saint-anthony-of-padua"
   ],
   "slots": {
     "en": {
-      "2026-11-28 17:00": "the-persecution-under-nero",
-      "2026-11-28 21:30": "the-binding-of-isaac",
-      "2026-11-28 02:00": "baptism",
       "2026-11-29 17:00": "advent",
       "2026-11-29 21:30": "the-word-bible",
       "2026-11-29 02:00": "mary-the-mother-of-jesus",
@@ -125,34 +125,13 @@
       "2026-12-04 02:00": "babylon",
       "2026-12-05 17:00": "the-edict-of-milan",
       "2026-12-05 21:30": "the-book-of-numbers",
-      "2026-12-05 02:00": "josephs-coat-of-many-colors"
+      "2026-12-05 02:00": "josephs-coat-of-many-colors",
+      "2026-12-06 17:00": "saint-nicholas",
+      "2026-12-06 21:30": "enoch",
+      "2026-12-06 02:00": "saint-anthony-of-padua"
     }
   },
   "posts": [
-    {
-      "id": "6b07a8dfa81808b909278fab",
-      "lang": "en",
-      "topic": "saint-peters-basilica",
-      "title": "Saint Peter's Basilica",
-      "when": "2026-11-26T16:41:00",
-      "checked": true
-    },
-    {
-      "id": "6b07a9fb17c413a44db6a765",
-      "lang": "en",
-      "topic": "the-jordan-river",
-      "title": "the Jordan River",
-      "when": "2026-11-26T21:14:00",
-      "checked": true
-    },
-    {
-      "id": "6b07ab195708c9071c71facf",
-      "lang": "en",
-      "topic": "the-book-of-exodus",
-      "title": "the Book of Exodus",
-      "when": "2026-11-27T02:33:00",
-      "checked": true
-    },
     {
       "id": "6b08faff5e6556230899b9d0",
       "lang": "en",
@@ -350,21 +329,45 @@
       "lang": "en",
       "topic": "the-edict-of-milan",
       "title": "the Edict of Milan",
-      "when": "2026-12-05T17:08:00"
+      "when": "2026-12-05T17:08:00",
+      "checked": true
     },
     {
       "id": "6b13f18653c0230dbbbafe24",
       "lang": "en",
       "topic": "the-book-of-numbers",
       "title": "the Book of Numbers",
-      "when": "2026-12-05T21:30:00"
+      "when": "2026-12-05T21:30:00",
+      "checked": true
     },
     {
       "id": "6b13f290a8afd55a9e0f703f",
       "lang": "en",
       "topic": "josephs-coat-of-many-colors",
       "title": "Joseph's coat of many colors",
-      "when": "2026-12-06T01:50:00"
+      "when": "2026-12-06T01:50:00",
+      "checked": true
+    },
+    {
+      "id": "6b153e2fb7c3b63c81eaf1dd",
+      "lang": "en",
+      "topic": "saint-nicholas",
+      "title": "Saint Nicholas",
+      "when": "2026-12-06T16:51:00"
+    },
+    {
+      "id": "6b154035faf066230cfd3c71",
+      "lang": "en",
+      "topic": "enoch",
+      "title": "Enoch",
+      "when": "2026-12-06T21:00:00"
+    },
+    {
+      "id": "6b15420784398cc9f1c54b2a",
+      "lang": "en",
+      "topic": "saint-anthony-of-padua",
+      "title": "Saint Anthony of Padua",
+      "when": "2026-12-07T02:33:00"
     }
   ]
 }
