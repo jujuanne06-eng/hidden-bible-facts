@@ -356,7 +356,8 @@
       "lang": "en",
       "topic": "elizabeth",
       "title": "Elizabeth",
-      "when": "2026-12-07T16:50:00"
+      "when": "2026-12-07T16:50:00",
+      "checked": true
     },
     {
       "id": "6b16a186e97036f93dcb8172",
