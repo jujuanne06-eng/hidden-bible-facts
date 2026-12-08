@@ -104,13 +104,13 @@
     "saint-anthony-of-padua",
     "elizabeth",
     "the-council-of-nicaea",
-    "cologne-cathedral"
+    "cologne-cathedral",
+    "the-burning-bush",
+    "noah",
+    "nineveh"
   ],
   "slots": {
     "en": {
-      "2026-11-30 17:00": "the-advent-wreath",
-      "2026-11-30 21:30": "cain",
-      "2026-11-30 02:00": "westminster-abbey",
       "2026-12-01 17:00": "the-dead-sea",
       "2026-12-01 21:30": "the-book-of-leviticus",
       "2026-12-01 02:00": "saint-teresa-of-avila",
@@ -131,34 +131,13 @@
       "2026-12-06 02:00": "saint-anthony-of-padua",
       "2026-12-07 17:00": "elizabeth",
       "2026-12-07 21:30": "the-council-of-nicaea",
-      "2026-12-07 02:00": "cologne-cathedral"
+      "2026-12-07 02:00": "cologne-cathedral",
+      "2026-12-08 17:00": "the-burning-bush",
+      "2026-12-08 21:30": "noah",
+      "2026-12-08 02:00": "nineveh"
     }
   },
   "posts": [
-    {
-      "id": "6b0a4aace4d5ce9eeb03c599",
-      "lang": "en",
-      "topic": "the-persecution-under-nero",
-      "title": "the persecution under Nero",
-      "when": "2026-11-28T17:16:00",
-      "checked": true
-    },
-    {
-      "id": "6b0a4c3da02652264ee4a3b1",
-      "lang": "en",
-      "topic": "the-binding-of-isaac",
-      "title": "the binding of Isaac",
-      "when": "2026-11-28T21:24:00",
-      "checked": true
-    },
-    {
-      "id": "6b0a4d7ee4d5ce9eeb03cdd8",
-      "lang": "en",
-      "topic": "baptism",
-      "title": "baptism",
-      "when": "2026-11-29T01:52:00",
-      "checked": true
-    },
     {
       "id": "6b0b9b77a0d67ed4831f791f",
       "lang": "en",
@@ -364,14 +343,37 @@
       "lang": "en",
       "topic": "the-council-of-nicaea",
       "title": "the Council of Nicaea",
-      "when": "2026-12-07T20:59:00"
+      "when": "2026-12-07T20:59:00",
+      "checked": true
     },
     {
       "id": "6b16a2c17f6fff094190012e",
       "lang": "en",
       "topic": "cologne-cathedral",
       "title": "Cologne Cathedral",
-      "when": "2026-12-08T02:02:00"
+      "when": "2026-12-08T02:02:00",
+      "checked": true
+    },
+    {
+      "id": "6b180928165e9c97435955b1",
+      "lang": "en",
+      "topic": "the-burning-bush",
+      "title": "the burning bush",
+      "when": "2026-12-08T17:14:00"
+    },
+    {
+      "id": "6b180abc3f1bc507122c3c67",
+      "lang": "en",
+      "topic": "noah",
+      "title": "Noah",
+      "when": "2026-12-08T21:04:00"
+    },
+    {
+      "id": "6b180c7aac0e0edd519f4344",
+      "lang": "en",
+      "topic": "nineveh",
+      "title": "Nineveh",
+      "when": "2026-12-09T01:28:00"
     }
   ],
   "reminders": [
