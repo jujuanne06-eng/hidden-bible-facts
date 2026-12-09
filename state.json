@@ -107,13 +107,13 @@
     "cologne-cathedral",
     "the-burning-bush",
     "noah",
-    "nineveh"
+    "nineveh",
+    "saint-anthony-the-great",
+    "the-book-of-deuteronomy",
+    "holy-communion"
   ],
   "slots": {
     "en": {
-      "2026-12-01 17:00": "the-dead-sea",
-      "2026-12-01 21:30": "the-book-of-leviticus",
-      "2026-12-01 02:00": "saint-teresa-of-avila",
       "2026-12-02 17:00": "constantine-the-great",
       "2026-12-02 21:30": "jacobs-ladder",
       "2026-12-02 02:00": "abel",
@@ -134,34 +134,13 @@
       "2026-12-07 02:00": "cologne-cathedral",
       "2026-12-08 17:00": "the-burning-bush",
       "2026-12-08 21:30": "noah",
-      "2026-12-08 02:00": "nineveh"
+      "2026-12-08 02:00": "nineveh",
+      "2026-12-09 17:00": "saint-anthony-the-great",
+      "2026-12-09 21:30": "the-book-of-deuteronomy",
+      "2026-12-09 02:00": "holy-communion"
     }
   },
   "posts": [
-    {
-      "id": "6b0b9b77a0d67ed4831f791f",
-      "lang": "en",
-      "topic": "advent",
-      "title": "Advent",
-      "when": "2026-11-29T16:26:00",
-      "checked": true
-    },
-    {
-      "id": "6b0b9c9e62ba74541acf2e5a",
-      "lang": "en",
-      "topic": "the-word-bible",
-      "title": "the word Bible",
-      "when": "2026-11-29T21:31:00",
-      "checked": true
-    },
-    {
-      "id": "6b0b9db85207003301e5cc1e",
-      "lang": "en",
-      "topic": "mary-the-mother-of-jesus",
-      "title": "Mary the mother of Jesus",
-      "when": "2026-11-30T02:29:00",
-      "checked": true
-    },
     {
       "id": "6b0cf0ba3080376a90904ed5",
       "lang": "en",
@@ -359,21 +338,45 @@
       "lang": "en",
       "topic": "the-burning-bush",
       "title": "the burning bush",
-      "when": "2026-12-08T17:14:00"
+      "when": "2026-12-08T17:14:00",
+      "checked": true
     },
     {
       "id": "6b180abc3f1bc507122c3c67",
       "lang": "en",
       "topic": "noah",
       "title": "Noah",
-      "when": "2026-12-08T21:04:00"
+      "when": "2026-12-08T21:04:00",
+      "checked": true
     },
     {
       "id": "6b180c7aac0e0edd519f4344",
       "lang": "en",
       "topic": "nineveh",
       "title": "Nineveh",
-      "when": "2026-12-09T01:28:00"
+      "when": "2026-12-09T01:28:00",
+      "checked": true
+    },
+    {
+      "id": "6b1972b36f08561294d45075",
+      "lang": "en",
+      "topic": "saint-anthony-the-great",
+      "title": "Saint Anthony the Great",
+      "when": "2026-12-09T16:59:00"
+    },
+    {
+      "id": "6b197410a942423bc29659d4",
+      "lang": "en",
+      "topic": "the-book-of-deuteronomy",
+      "title": "the Book of Deuteronomy",
+      "when": "2026-12-09T21:58:00"
+    },
+    {
+      "id": "6b19753ff7cf8cd68713f74c",
+      "lang": "en",
+      "topic": "holy-communion",
+      "title": "Holy Communion",
+      "when": "2026-12-10T02:15:00"
     }
   ],
   "reminders": [
