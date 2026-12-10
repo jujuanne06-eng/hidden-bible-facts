@@ -110,13 +110,13 @@
     "nineveh",
     "saint-anthony-the-great",
     "the-book-of-deuteronomy",
-    "holy-communion"
+    "holy-communion",
+    "hallelujah",
+    "zechariah-the-priest",
+    "the-ichthys-fish-symbol"
   ],
   "slots": {
     "en": {
-      "2026-12-02 17:00": "constantine-the-great",
-      "2026-12-02 21:30": "jacobs-ladder",
-      "2026-12-02 02:00": "abel",
       "2026-12-03 17:00": "joseph-of-nazareth",
       "2026-12-03 21:30": "mother-teresa",
       "2026-12-03 02:00": "the-crucifix",
@@ -137,34 +137,13 @@
       "2026-12-08 02:00": "nineveh",
       "2026-12-09 17:00": "saint-anthony-the-great",
       "2026-12-09 21:30": "the-book-of-deuteronomy",
-      "2026-12-09 02:00": "holy-communion"
+      "2026-12-09 02:00": "holy-communion",
+      "2026-12-10 17:00": "hallelujah",
+      "2026-12-10 21:30": "zechariah-the-priest",
+      "2026-12-10 02:00": "the-ichthys-fish-symbol"
     }
   },
   "posts": [
-    {
-      "id": "6b0cf0ba3080376a90904ed5",
-      "lang": "en",
-      "topic": "the-advent-wreath",
-      "title": "the Advent wreath",
-      "when": "2026-11-30T17:19:00",
-      "checked": true
-    },
-    {
-      "id": "6b0cf1f926bddb787215eb26",
-      "lang": "en",
-      "topic": "cain",
-      "title": "Cain",
-      "when": "2026-11-30T21:41:00",
-      "checked": true
-    },
-    {
-      "id": "6b0cf35526bddb787215ee65",
-      "lang": "en",
-      "topic": "westminster-abbey",
-      "title": "Westminster Abbey",
-      "when": "2026-12-01T01:43:00",
-      "checked": true
-    },
     {
       "id": "6b0f2aa626c927ad4216cc1c",
       "lang": "en",
@@ -370,17 +349,41 @@
       "lang": "en",
       "topic": "the-book-of-deuteronomy",
       "title": "the Book of Deuteronomy",
-      "when": "2026-12-09T21:58:00"
+      "when": "2026-12-09T21:58:00",
+      "checked": true
     },
     {
       "id": "6b19753ff7cf8cd68713f74c",
       "lang": "en",
       "topic": "holy-communion",
       "title": "Holy Communion",
-      "when": "2026-12-10T02:15:00"
+      "when": "2026-12-10T02:15:00",
+      "checked": true
+    },
+    {
+      "id": "6b1addf7c820f58eb4df22ab",
+      "lang": "en",
+      "topic": "hallelujah",
+      "title": "Hallelujah",
+      "when": "2026-12-10T18:29:00"
+    },
+    {
+      "id": "6b1adf20a133e4a83e3c6515",
+      "lang": "en",
+      "topic": "zechariah-the-priest",
+      "title": "Zechariah the priest",
+      "when": "2026-12-10T21:52:00"
+    },
+    {
+      "id": "6b1ae0b2498814e4020a6853",
+      "lang": "en",
+      "topic": "the-ichthys-fish-symbol",
+      "title": "the ichthys fish symbol",
+      "when": "2026-12-11T01:43:00"
     }
   ],
   "reminders": [
-    "topics:en:124:20"
+    "topics:en:124:20",
+    "topics:en:124:10"
   ]
 }
