@@ -365,7 +365,8 @@
       "lang": "en",
       "topic": "hallelujah",
       "title": "Hallelujah",
-      "when": "2026-12-10T18:29:00"
+      "when": "2026-12-10T18:29:00",
+      "checked": true
     },
     {
       "id": "6b1adf20a133e4a83e3c6515",
