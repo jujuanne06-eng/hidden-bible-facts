@@ -368,14 +368,16 @@
       "lang": "en",
       "topic": "saint-lucy",
       "title": "Saint Lucy",
-      "when": "2026-12-11T20:03:00"
+      "when": "2026-12-11T20:03:00",
+      "checked": true
     },
     {
       "id": "6b1c44a3015e1d701b874e36",
       "lang": "en",
       "topic": "christmas-trees",
       "title": "Christmas trees",
-      "when": "2026-12-11T22:03:00"
+      "when": "2026-12-11T22:03:00",
+      "checked": true
     },
     {
       "id": "6b1c463439917d812e87b5b6",
