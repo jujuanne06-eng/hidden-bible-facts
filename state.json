@@ -113,13 +113,13 @@
     "holy-communion",
     "hallelujah",
     "zechariah-the-priest",
-    "the-ichthys-fish-symbol"
+    "the-ichthys-fish-symbol",
+    "saint-lucy",
+    "christmas-trees",
+    "nativity-scenes"
   ],
   "slots": {
     "en": {
-      "2026-12-03 17:00": "joseph-of-nazareth",
-      "2026-12-03 21:30": "mother-teresa",
-      "2026-12-03 02:00": "the-crucifix",
       "2026-12-04 17:00": "canterbury-cathedral",
       "2026-12-04 21:30": "seth",
       "2026-12-04 02:00": "babylon",
@@ -140,34 +140,13 @@
       "2026-12-09 02:00": "holy-communion",
       "2026-12-10 17:00": "hallelujah",
       "2026-12-10 21:30": "zechariah-the-priest",
-      "2026-12-10 02:00": "the-ichthys-fish-symbol"
+      "2026-12-10 02:00": "the-ichthys-fish-symbol",
+      "2026-12-11 17:00": "saint-lucy",
+      "2026-12-11 21:30": "christmas-trees",
+      "2026-12-11 02:00": "nativity-scenes"
     }
   },
   "posts": [
-    {
-      "id": "6b0f2aa626c927ad4216cc1c",
-      "lang": "en",
-      "topic": "the-dead-sea",
-      "title": "the Dead Sea",
-      "when": "2026-12-01T21:30:00",
-      "checked": true
-    },
-    {
-      "id": "6b0f2bf7941ed131e41544f3",
-      "lang": "en",
-      "topic": "the-book-of-leviticus",
-      "title": "the Book of Leviticus",
-      "when": "2026-12-01T23:30:00",
-      "checked": true
-    },
-    {
-      "id": "6b0f2d5e32b8421f5a80af2f",
-      "lang": "en",
-      "topic": "saint-teresa-of-avila",
-      "title": "Saint Teresa of Avila",
-      "when": "2026-12-02T02:09:00",
-      "checked": true
-    },
     {
       "id": "6b0f57d4be0c329f2f118361",
       "lang": "en",
@@ -373,14 +352,37 @@
       "lang": "en",
       "topic": "zechariah-the-priest",
       "title": "Zechariah the priest",
-      "when": "2026-12-10T21:52:00"
+      "when": "2026-12-10T21:52:00",
+      "checked": true
     },
     {
       "id": "6b1ae0b2498814e4020a6853",
       "lang": "en",
       "topic": "the-ichthys-fish-symbol",
       "title": "the ichthys fish symbol",
-      "when": "2026-12-11T01:43:00"
+      "when": "2026-12-11T01:43:00",
+      "checked": true
+    },
+    {
+      "id": "6b1c4370ca02a4d5bc27925c",
+      "lang": "en",
+      "topic": "saint-lucy",
+      "title": "Saint Lucy",
+      "when": "2026-12-11T20:03:00"
+    },
+    {
+      "id": "6b1c44a3015e1d701b874e36",
+      "lang": "en",
+      "topic": "christmas-trees",
+      "title": "Christmas trees",
+      "when": "2026-12-11T22:03:00"
+    },
+    {
+      "id": "6b1c463439917d812e87b5b6",
+      "lang": "en",
+      "topic": "nativity-scenes",
+      "title": "nativity scenes",
+      "when": "2026-12-12T01:26:00"
     }
   ],
   "reminders": [
