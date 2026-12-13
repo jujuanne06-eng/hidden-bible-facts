@@ -374,7 +374,8 @@
       "lang": "en",
       "topic": "the-star-of-bethlehem",
       "title": "the star of Bethlehem",
-      "when": "2026-12-13T17:54:00"
+      "when": "2026-12-13T17:54:00",
+      "checked": true
     },
     {
       "id": "6b1ec999b8c83f5a6927667a",
