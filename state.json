@@ -119,13 +119,13 @@
     "nativity-scenes",
     "the-word-christmas",
     "christmas-carols",
-    "the-nativity"
+    "the-nativity",
+    "the-star-of-bethlehem",
+    "midnight-mass",
+    "christmas"
   ],
   "slots": {
     "en": {
-      "2026-12-05 17:00": "the-edict-of-milan",
-      "2026-12-05 21:30": "the-book-of-numbers",
-      "2026-12-05 02:00": "josephs-coat-of-many-colors",
       "2026-12-06 17:00": "saint-nicholas",
       "2026-12-06 21:30": "enoch",
       "2026-12-06 02:00": "saint-anthony-of-padua",
@@ -146,34 +146,13 @@
       "2026-12-11 02:00": "nativity-scenes",
       "2026-12-12 17:00": "the-word-christmas",
       "2026-12-12 21:30": "christmas-carols",
-      "2026-12-12 02:00": "the-nativity"
+      "2026-12-12 02:00": "the-nativity",
+      "2026-12-13 17:00": "the-star-of-bethlehem",
+      "2026-12-13 21:30": "midnight-mass",
+      "2026-12-13 02:00": "christmas"
     }
   },
   "posts": [
-    {
-      "id": "6b10bf68de755017aba225d8",
-      "lang": "en",
-      "topic": "joseph-of-nazareth",
-      "title": "Joseph of Nazareth",
-      "when": "2026-12-03T17:27:00",
-      "checked": true
-    },
-    {
-      "id": "6b10c0f4352329669a168e44",
-      "lang": "en",
-      "topic": "mother-teresa",
-      "title": "Mother Teresa",
-      "when": "2026-12-03T21:47:00",
-      "checked": true
-    },
-    {
-      "id": "6b10c239fc8f48e8bcc0f15b",
-      "lang": "en",
-      "topic": "the-crucifix",
-      "title": "the crucifix",
-      "when": "2026-12-04T01:59:00",
-      "checked": true
-    },
     {
       "id": "6b1235f7717491c91b023dad",
       "lang": "en",
@@ -379,14 +358,37 @@
       "lang": "en",
       "topic": "christmas-carols",
       "title": "Christmas carols",
-      "when": "2026-12-12T21:48:00"
+      "when": "2026-12-12T21:48:00",
+      "checked": true
     },
     {
       "id": "6b1d84643ff44300501470ae",
       "lang": "en",
       "topic": "the-nativity",
       "title": "the Nativity",
-      "when": "2026-12-13T01:35:00"
+      "when": "2026-12-13T01:35:00",
+      "checked": true
+    },
+    {
+      "id": "6b1ec88fd5e2ff56e800eeb0",
+      "lang": "en",
+      "topic": "the-star-of-bethlehem",
+      "title": "the star of Bethlehem",
+      "when": "2026-12-13T17:54:00"
+    },
+    {
+      "id": "6b1ec999b8c83f5a6927667a",
+      "lang": "en",
+      "topic": "midnight-mass",
+      "title": "midnight Mass",
+      "when": "2026-12-13T21:30:00"
+    },
+    {
+      "id": "6b1ecab59b91d58f71a6c570",
+      "lang": "en",
+      "topic": "christmas",
+      "title": "Christmas",
+      "when": "2026-12-14T02:16:00"
     }
   ],
   "reminders": [
