@@ -123,7 +123,9 @@
     "the-star-of-bethlehem",
     "midnight-mass",
     "christmas",
-    "the-twelve-days-of-christmas"
+    "the-twelve-days-of-christmas",
+    "the-nicene-creed",
+    "nimrod"
   ],
   "slots": {
     "en": {
@@ -148,26 +150,12 @@
       "2026-12-13 17:00": "the-star-of-bethlehem",
       "2026-12-13 21:30": "midnight-mass",
       "2026-12-13 02:00": "christmas",
-      "2026-12-14 17:00": "the-twelve-days-of-christmas"
+      "2026-12-14 17:00": "the-twelve-days-of-christmas",
+      "2026-12-14 21:30": "the-nicene-creed",
+      "2026-12-14 02:00": "nimrod"
     }
   },
   "posts": [
-    {
-      "id": "6b12379b5534efc58c746588",
-      "lang": "en",
-      "topic": "seth",
-      "title": "Seth",
-      "when": "2026-12-04T20:59:00",
-      "checked": true
-    },
-    {
-      "id": "6b123953d6b9cef4f5a55f53",
-      "lang": "en",
-      "topic": "babylon",
-      "title": "Babylon",
-      "when": "2026-12-05T02:15:00",
-      "checked": true
-    },
     {
       "id": "6b13f0613a1e3eb4e4712b2a",
       "lang": "en",
@@ -389,7 +377,22 @@
       "lang": "en",
       "topic": "the-twelve-days-of-christmas",
       "title": "the twelve days of Christmas",
-      "when": "2026-12-14T19:14:00"
+      "when": "2026-12-14T19:14:00",
+      "checked": true
+    },
+    {
+      "id": "6b206629ceb589ff7054251e",
+      "lang": "en",
+      "topic": "the-nicene-creed",
+      "title": "the Nicene Creed",
+      "when": "2026-12-14T23:16:00"
+    },
+    {
+      "id": "6b206758f8dbe82a19742bc8",
+      "lang": "en",
+      "topic": "nimrod",
+      "title": "Nimrod",
+      "when": "2026-12-15T01:45:00"
     }
   ],
   "reminders": [
