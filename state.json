@@ -122,13 +122,11 @@
     "the-nativity",
     "the-star-of-bethlehem",
     "midnight-mass",
-    "christmas"
+    "christmas",
+    "the-twelve-days-of-christmas"
   ],
   "slots": {
     "en": {
-      "2026-12-06 17:00": "saint-nicholas",
-      "2026-12-06 21:30": "enoch",
-      "2026-12-06 02:00": "saint-anthony-of-padua",
       "2026-12-07 17:00": "elizabeth",
       "2026-12-07 21:30": "the-council-of-nicaea",
       "2026-12-07 02:00": "cologne-cathedral",
@@ -149,18 +147,11 @@
       "2026-12-12 02:00": "the-nativity",
       "2026-12-13 17:00": "the-star-of-bethlehem",
       "2026-12-13 21:30": "midnight-mass",
-      "2026-12-13 02:00": "christmas"
+      "2026-12-13 02:00": "christmas",
+      "2026-12-14 17:00": "the-twelve-days-of-christmas"
     }
   },
   "posts": [
-    {
-      "id": "6b1235f7717491c91b023dad",
-      "lang": "en",
-      "topic": "canterbury-cathedral",
-      "title": "Canterbury Cathedral",
-      "when": "2026-12-04T16:50:00",
-      "checked": true
-    },
     {
       "id": "6b12379b5534efc58c746588",
       "lang": "en",
@@ -382,14 +373,23 @@
       "lang": "en",
       "topic": "midnight-mass",
       "title": "midnight Mass",
-      "when": "2026-12-13T21:30:00"
+      "when": "2026-12-13T21:30:00",
+      "checked": true
     },
     {
       "id": "6b1ecab59b91d58f71a6c570",
       "lang": "en",
       "topic": "christmas",
       "title": "Christmas",
-      "when": "2026-12-14T02:16:00"
+      "when": "2026-12-14T02:16:00",
+      "checked": true
+    },
+    {
+      "id": "6b202cba06da93e8cc342a02",
+      "lang": "en",
+      "topic": "the-twelve-days-of-christmas",
+      "title": "the twelve days of Christmas",
+      "when": "2026-12-14T19:14:00"
     }
   ],
   "reminders": [
