@@ -380,14 +380,16 @@
       "lang": "en",
       "topic": "the-ten-plagues-of-egypt",
       "title": "the ten plagues of Egypt",
-      "when": "2026-12-15T16:58:00"
+      "when": "2026-12-15T16:58:00",
+      "checked": true
     },
     {
       "id": "6b20a30d14be95fac625f3fd",
       "lang": "en",
       "topic": "saint-jerome",
       "title": "Saint Jerome",
-      "when": "2026-12-15T21:56:00"
+      "when": "2026-12-15T21:56:00",
+      "checked": true
     },
     {
       "id": "6b20a4370ab66869d809f872",
