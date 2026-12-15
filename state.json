@@ -125,13 +125,13 @@
     "christmas",
     "the-twelve-days-of-christmas",
     "the-nicene-creed",
-    "nimrod"
+    "nimrod",
+    "the-ten-plagues-of-egypt",
+    "saint-jerome",
+    "chartres-cathedral"
   ],
   "slots": {
     "en": {
-      "2026-12-07 17:00": "elizabeth",
-      "2026-12-07 21:30": "the-council-of-nicaea",
-      "2026-12-07 02:00": "cologne-cathedral",
       "2026-12-08 17:00": "the-burning-bush",
       "2026-12-08 21:30": "noah",
       "2026-12-08 02:00": "nineveh",
@@ -152,34 +152,13 @@
       "2026-12-13 02:00": "christmas",
       "2026-12-14 17:00": "the-twelve-days-of-christmas",
       "2026-12-14 21:30": "the-nicene-creed",
-      "2026-12-14 02:00": "nimrod"
+      "2026-12-14 02:00": "nimrod",
+      "2026-12-15 17:00": "the-ten-plagues-of-egypt",
+      "2026-12-15 21:30": "saint-jerome",
+      "2026-12-15 02:00": "chartres-cathedral"
     }
   },
   "posts": [
-    {
-      "id": "6b13f0613a1e3eb4e4712b2a",
-      "lang": "en",
-      "topic": "the-edict-of-milan",
-      "title": "the Edict of Milan",
-      "when": "2026-12-05T17:08:00",
-      "checked": true
-    },
-    {
-      "id": "6b13f18653c0230dbbbafe24",
-      "lang": "en",
-      "topic": "the-book-of-numbers",
-      "title": "the Book of Numbers",
-      "when": "2026-12-05T21:30:00",
-      "checked": true
-    },
-    {
-      "id": "6b13f290a8afd55a9e0f703f",
-      "lang": "en",
-      "topic": "josephs-coat-of-many-colors",
-      "title": "Joseph's coat of many colors",
-      "when": "2026-12-06T01:50:00",
-      "checked": true
-    },
     {
       "id": "6b153e2fb7c3b63c81eaf1dd",
       "lang": "en",
@@ -385,14 +364,37 @@
       "lang": "en",
       "topic": "the-nicene-creed",
       "title": "the Nicene Creed",
-      "when": "2026-12-14T23:16:00"
+      "when": "2026-12-14T23:16:00",
+      "checked": true
     },
     {
       "id": "6b206758f8dbe82a19742bc8",
       "lang": "en",
       "topic": "nimrod",
       "title": "Nimrod",
-      "when": "2026-12-15T01:45:00"
+      "when": "2026-12-15T01:45:00",
+      "checked": true
+    },
+    {
+      "id": "6b20a1ee2088cb720b22967e",
+      "lang": "en",
+      "topic": "the-ten-plagues-of-egypt",
+      "title": "the ten plagues of Egypt",
+      "when": "2026-12-15T16:58:00"
+    },
+    {
+      "id": "6b20a30d14be95fac625f3fd",
+      "lang": "en",
+      "topic": "saint-jerome",
+      "title": "Saint Jerome",
+      "when": "2026-12-15T21:56:00"
+    },
+    {
+      "id": "6b20a4370ab66869d809f872",
+      "lang": "en",
+      "topic": "chartres-cathedral",
+      "title": "Chartres Cathedral",
+      "when": "2026-12-16T02:17:00"
     }
   ],
   "reminders": [
