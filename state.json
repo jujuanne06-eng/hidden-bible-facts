@@ -128,13 +128,13 @@
     "nimrod",
     "the-ten-plagues-of-egypt",
     "saint-jerome",
-    "chartres-cathedral"
+    "chartres-cathedral",
+    "jericho",
+    "abraham",
+    "the-desert-fathers"
   ],
   "slots": {
     "en": {
-      "2026-12-08 17:00": "the-burning-bush",
-      "2026-12-08 21:30": "noah",
-      "2026-12-08 02:00": "nineveh",
       "2026-12-09 17:00": "saint-anthony-the-great",
       "2026-12-09 21:30": "the-book-of-deuteronomy",
       "2026-12-09 02:00": "holy-communion",
@@ -155,34 +155,13 @@
       "2026-12-14 02:00": "nimrod",
       "2026-12-15 17:00": "the-ten-plagues-of-egypt",
       "2026-12-15 21:30": "saint-jerome",
-      "2026-12-15 02:00": "chartres-cathedral"
+      "2026-12-15 02:00": "chartres-cathedral",
+      "2026-12-16 17:00": "jericho",
+      "2026-12-16 21:30": "abraham",
+      "2026-12-16 02:00": "the-desert-fathers"
     }
   },
   "posts": [
-    {
-      "id": "6b153e2fb7c3b63c81eaf1dd",
-      "lang": "en",
-      "topic": "saint-nicholas",
-      "title": "Saint Nicholas",
-      "when": "2026-12-06T16:51:00",
-      "checked": true
-    },
-    {
-      "id": "6b154035faf066230cfd3c71",
-      "lang": "en",
-      "topic": "enoch",
-      "title": "Enoch",
-      "when": "2026-12-06T21:00:00",
-      "checked": true
-    },
-    {
-      "id": "6b15420784398cc9f1c54b2a",
-      "lang": "en",
-      "topic": "saint-anthony-of-padua",
-      "title": "Saint Anthony of Padua",
-      "when": "2026-12-07T02:33:00",
-      "checked": true
-    },
     {
       "id": "6b16a042e681d29008e8bc45",
       "lang": "en",
@@ -397,6 +376,27 @@
       "topic": "chartres-cathedral",
       "title": "Chartres Cathedral",
       "when": "2026-12-16T02:17:00"
+    },
+    {
+      "id": "6b21e27d001fc1ebf7e58468",
+      "lang": "en",
+      "topic": "jericho",
+      "title": "Jericho",
+      "when": "2026-12-16T17:09:00"
+    },
+    {
+      "id": "6b21e47b9d9003c333cd997b",
+      "lang": "en",
+      "topic": "abraham",
+      "title": "Abraham",
+      "when": "2026-12-16T21:52:00"
+    },
+    {
+      "id": "6b21e689b736c73b5d614a1c",
+      "lang": "en",
+      "topic": "the-desert-fathers",
+      "title": "the Desert Fathers",
+      "when": "2026-12-17T01:50:00"
     }
   ],
   "reminders": [
