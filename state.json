@@ -375,7 +375,8 @@
       "lang": "en",
       "topic": "chartres-cathedral",
       "title": "Chartres Cathedral",
-      "when": "2026-12-16T02:17:00"
+      "when": "2026-12-16T02:17:00",
+      "checked": true
     },
     {
       "id": "6b21e27d001fc1ebf7e58468",
