@@ -131,13 +131,13 @@
     "chartres-cathedral",
     "jericho",
     "abraham",
-    "the-desert-fathers"
+    "the-desert-fathers",
+    "the-book-of-judges",
+    "andrew",
+    "the-first-passover"
   ],
   "slots": {
     "en": {
-      "2026-12-09 17:00": "saint-anthony-the-great",
-      "2026-12-09 21:30": "the-book-of-deuteronomy",
-      "2026-12-09 02:00": "holy-communion",
       "2026-12-10 17:00": "hallelujah",
       "2026-12-10 21:30": "zechariah-the-priest",
       "2026-12-10 02:00": "the-ichthys-fish-symbol",
@@ -158,34 +158,13 @@
       "2026-12-15 02:00": "chartres-cathedral",
       "2026-12-16 17:00": "jericho",
       "2026-12-16 21:30": "abraham",
-      "2026-12-16 02:00": "the-desert-fathers"
+      "2026-12-16 02:00": "the-desert-fathers",
+      "2026-12-17 17:00": "the-book-of-judges",
+      "2026-12-17 21:30": "andrew",
+      "2026-12-17 02:00": "the-first-passover"
     }
   },
   "posts": [
-    {
-      "id": "6b16a042e681d29008e8bc45",
-      "lang": "en",
-      "topic": "elizabeth",
-      "title": "Elizabeth",
-      "when": "2026-12-07T16:50:00",
-      "checked": true
-    },
-    {
-      "id": "6b16a186e97036f93dcb8172",
-      "lang": "en",
-      "topic": "the-council-of-nicaea",
-      "title": "the Council of Nicaea",
-      "when": "2026-12-07T20:59:00",
-      "checked": true
-    },
-    {
-      "id": "6b16a2c17f6fff094190012e",
-      "lang": "en",
-      "topic": "cologne-cathedral",
-      "title": "Cologne Cathedral",
-      "when": "2026-12-08T02:02:00",
-      "checked": true
-    },
     {
       "id": "6b180928165e9c97435955b1",
       "lang": "en",
@@ -383,21 +362,45 @@
       "lang": "en",
       "topic": "jericho",
       "title": "Jericho",
-      "when": "2026-12-16T17:09:00"
+      "when": "2026-12-16T17:09:00",
+      "checked": true
     },
     {
       "id": "6b21e47b9d9003c333cd997b",
       "lang": "en",
       "topic": "abraham",
       "title": "Abraham",
-      "when": "2026-12-16T21:52:00"
+      "when": "2026-12-16T21:52:00",
+      "checked": true
     },
     {
       "id": "6b21e689b736c73b5d614a1c",
       "lang": "en",
       "topic": "the-desert-fathers",
       "title": "the Desert Fathers",
-      "when": "2026-12-17T01:50:00"
+      "when": "2026-12-17T01:50:00",
+      "checked": true
+    },
+    {
+      "id": "6b2346bc1b4adff9656779e1",
+      "lang": "en",
+      "topic": "the-book-of-judges",
+      "title": "the Book of Judges",
+      "when": "2026-12-17T17:06:00"
+    },
+    {
+      "id": "6b2348ab66ddd7814c02bac4",
+      "lang": "en",
+      "topic": "andrew",
+      "title": "Andrew",
+      "when": "2026-12-17T21:11:00"
+    },
+    {
+      "id": "6b234a6db17009d715ed3b8c",
+      "lang": "en",
+      "topic": "the-first-passover",
+      "title": "the first Passover",
+      "when": "2026-12-18T01:52:00"
     }
   ],
   "reminders": [
