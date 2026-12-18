@@ -134,13 +134,13 @@
     "the-desert-fathers",
     "the-book-of-judges",
     "andrew",
-    "the-first-passover"
+    "the-first-passover",
+    "saint-ambrose",
+    "sarah",
+    "milan-cathedral"
   ],
   "slots": {
     "en": {
-      "2026-12-10 17:00": "hallelujah",
-      "2026-12-10 21:30": "zechariah-the-priest",
-      "2026-12-10 02:00": "the-ichthys-fish-symbol",
       "2026-12-11 17:00": "saint-lucy",
       "2026-12-11 21:30": "christmas-trees",
       "2026-12-11 02:00": "nativity-scenes",
@@ -161,34 +161,13 @@
       "2026-12-16 02:00": "the-desert-fathers",
       "2026-12-17 17:00": "the-book-of-judges",
       "2026-12-17 21:30": "andrew",
-      "2026-12-17 02:00": "the-first-passover"
+      "2026-12-17 02:00": "the-first-passover",
+      "2026-12-18 17:00": "saint-ambrose",
+      "2026-12-18 21:30": "sarah",
+      "2026-12-18 02:00": "milan-cathedral"
     }
   },
   "posts": [
-    {
-      "id": "6b180928165e9c97435955b1",
-      "lang": "en",
-      "topic": "the-burning-bush",
-      "title": "the burning bush",
-      "when": "2026-12-08T17:14:00",
-      "checked": true
-    },
-    {
-      "id": "6b180abc3f1bc507122c3c67",
-      "lang": "en",
-      "topic": "noah",
-      "title": "Noah",
-      "when": "2026-12-08T21:04:00",
-      "checked": true
-    },
-    {
-      "id": "6b180c7aac0e0edd519f4344",
-      "lang": "en",
-      "topic": "nineveh",
-      "title": "Nineveh",
-      "when": "2026-12-09T01:28:00",
-      "checked": true
-    },
     {
       "id": "6b1972b36f08561294d45075",
       "lang": "en",
@@ -386,21 +365,45 @@
       "lang": "en",
       "topic": "the-book-of-judges",
       "title": "the Book of Judges",
-      "when": "2026-12-17T17:06:00"
+      "when": "2026-12-17T17:06:00",
+      "checked": true
     },
     {
       "id": "6b2348ab66ddd7814c02bac4",
       "lang": "en",
       "topic": "andrew",
       "title": "Andrew",
-      "when": "2026-12-17T21:11:00"
+      "when": "2026-12-17T21:11:00",
+      "checked": true
     },
     {
       "id": "6b234a6db17009d715ed3b8c",
       "lang": "en",
       "topic": "the-first-passover",
       "title": "the first Passover",
-      "when": "2026-12-18T01:52:00"
+      "when": "2026-12-18T01:52:00",
+      "checked": true
+    },
+    {
+      "id": "6b24976120a94dfac0b76f92",
+      "lang": "en",
+      "topic": "saint-ambrose",
+      "title": "Saint Ambrose",
+      "when": "2026-12-18T16:49:00"
+    },
+    {
+      "id": "6b24988d8c710f913dceff12",
+      "lang": "en",
+      "topic": "sarah",
+      "title": "Sarah",
+      "when": "2026-12-18T21:58:00"
+    },
+    {
+      "id": "6b2499e38f5288bd0c2476c0",
+      "lang": "en",
+      "topic": "milan-cathedral",
+      "title": "Milan Cathedral",
+      "when": "2026-12-19T02:19:00"
     }
   ],
   "reminders": [
