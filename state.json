@@ -140,13 +140,13 @@
     "milan-cathedral",
     "the-first-monks",
     "the-chi-rho",
-    "capernaum"
+    "capernaum",
+    "james-son-of-zebedee",
+    "saint-catherine-of-siena",
+    "manna-from-heaven"
   ],
   "slots": {
     "en": {
-      "2026-12-12 17:00": "the-word-christmas",
-      "2026-12-12 21:30": "christmas-carols",
-      "2026-12-12 02:00": "the-nativity",
       "2026-12-13 17:00": "the-star-of-bethlehem",
       "2026-12-13 21:30": "midnight-mass",
       "2026-12-13 02:00": "christmas",
@@ -167,34 +167,13 @@
       "2026-12-18 02:00": "milan-cathedral",
       "2026-12-19 17:00": "the-first-monks",
       "2026-12-19 21:30": "the-chi-rho",
-      "2026-12-19 02:00": "capernaum"
+      "2026-12-19 02:00": "capernaum",
+      "2026-12-20 17:00": "james-son-of-zebedee",
+      "2026-12-20 21:30": "saint-catherine-of-siena",
+      "2026-12-20 02:00": "manna-from-heaven"
     }
   },
   "posts": [
-    {
-      "id": "6b1addf7c820f58eb4df22ab",
-      "lang": "en",
-      "topic": "hallelujah",
-      "title": "Hallelujah",
-      "when": "2026-12-10T18:29:00",
-      "checked": true
-    },
-    {
-      "id": "6b1adf20a133e4a83e3c6515",
-      "lang": "en",
-      "topic": "zechariah-the-priest",
-      "title": "Zechariah the priest",
-      "when": "2026-12-10T21:52:00",
-      "checked": true
-    },
-    {
-      "id": "6b1ae0b2498814e4020a6853",
-      "lang": "en",
-      "topic": "the-ichthys-fish-symbol",
-      "title": "the ichthys fish symbol",
-      "when": "2026-12-11T01:43:00",
-      "checked": true
-    },
     {
       "id": "6b1c4370ca02a4d5bc27925c",
       "lang": "en",
@@ -392,21 +371,45 @@
       "lang": "en",
       "topic": "the-first-monks",
       "title": "the first monks",
-      "when": "2026-12-19T16:47:00"
+      "when": "2026-12-19T16:47:00",
+      "checked": true
     },
     {
       "id": "6b263c9cdf654e7011ffd6d3",
       "lang": "en",
       "topic": "the-chi-rho",
       "title": "the Chi Rho",
-      "when": "2026-12-19T22:05:00"
+      "when": "2026-12-19T22:05:00",
+      "checked": true
     },
     {
       "id": "6b263dd1df654e7011ffda31",
       "lang": "en",
       "topic": "capernaum",
       "title": "Capernaum",
-      "when": "2026-12-20T02:03:00"
+      "when": "2026-12-20T02:03:00",
+      "checked": true
+    },
+    {
+      "id": "6b2794eb6a46ee7cfd9da523",
+      "lang": "en",
+      "topic": "james-son-of-zebedee",
+      "title": "James son of Zebedee",
+      "when": "2026-12-20T16:58:00"
+    },
+    {
+      "id": "6b2796470c53492b2129949a",
+      "lang": "en",
+      "topic": "saint-catherine-of-siena",
+      "title": "Saint Catherine of Siena",
+      "when": "2026-12-20T22:01:00"
+    },
+    {
+      "id": "6b279795e9d4bab29d286494",
+      "lang": "en",
+      "topic": "manna-from-heaven",
+      "title": "manna from heaven",
+      "when": "2026-12-21T01:40:00"
     }
   ],
   "reminders": [
