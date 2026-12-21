@@ -143,13 +143,13 @@
     "capernaum",
     "james-son-of-zebedee",
     "saint-catherine-of-siena",
-    "manna-from-heaven"
+    "manna-from-heaven",
+    "hagar",
+    "the-books-of-samuel",
+    "the-great-schism"
   ],
   "slots": {
     "en": {
-      "2026-12-13 17:00": "the-star-of-bethlehem",
-      "2026-12-13 21:30": "midnight-mass",
-      "2026-12-13 02:00": "christmas",
       "2026-12-14 17:00": "the-twelve-days-of-christmas",
       "2026-12-14 21:30": "the-nicene-creed",
       "2026-12-14 02:00": "nimrod",
@@ -170,34 +170,13 @@
       "2026-12-19 02:00": "capernaum",
       "2026-12-20 17:00": "james-son-of-zebedee",
       "2026-12-20 21:30": "saint-catherine-of-siena",
-      "2026-12-20 02:00": "manna-from-heaven"
+      "2026-12-20 02:00": "manna-from-heaven",
+      "2026-12-21 17:00": "hagar",
+      "2026-12-21 21:30": "the-books-of-samuel",
+      "2026-12-21 02:00": "the-great-schism"
     }
   },
   "posts": [
-    {
-      "id": "6b1c4370ca02a4d5bc27925c",
-      "lang": "en",
-      "topic": "saint-lucy",
-      "title": "Saint Lucy",
-      "when": "2026-12-11T20:03:00",
-      "checked": true
-    },
-    {
-      "id": "6b1c44a3015e1d701b874e36",
-      "lang": "en",
-      "topic": "christmas-trees",
-      "title": "Christmas trees",
-      "when": "2026-12-11T22:03:00",
-      "checked": true
-    },
-    {
-      "id": "6b1c463439917d812e87b5b6",
-      "lang": "en",
-      "topic": "nativity-scenes",
-      "title": "nativity scenes",
-      "when": "2026-12-12T01:26:00",
-      "checked": true
-    },
     {
       "id": "6b1d81d646537320050908f7",
       "lang": "en",
@@ -395,21 +374,45 @@
       "lang": "en",
       "topic": "james-son-of-zebedee",
       "title": "James son of Zebedee",
-      "when": "2026-12-20T16:58:00"
+      "when": "2026-12-20T16:58:00",
+      "checked": true
     },
     {
       "id": "6b2796470c53492b2129949a",
       "lang": "en",
       "topic": "saint-catherine-of-siena",
       "title": "Saint Catherine of Siena",
-      "when": "2026-12-20T22:01:00"
+      "when": "2026-12-20T22:01:00",
+      "checked": true
     },
     {
       "id": "6b279795e9d4bab29d286494",
       "lang": "en",
       "topic": "manna-from-heaven",
       "title": "manna from heaven",
-      "when": "2026-12-21T01:40:00"
+      "when": "2026-12-21T01:40:00",
+      "checked": true
+    },
+    {
+      "id": "6b288c4c5bda0cc739af5829",
+      "lang": "en",
+      "topic": "hagar",
+      "title": "Hagar",
+      "when": "2026-12-21T16:36:00"
+    },
+    {
+      "id": "6b288dc57637b5f580f7637e",
+      "lang": "en",
+      "topic": "the-books-of-samuel",
+      "title": "the Books of Samuel",
+      "when": "2026-12-21T21:33:00"
+    },
+    {
+      "id": "6b288fb78b946260ead0e2f7",
+      "lang": "en",
+      "topic": "the-great-schism",
+      "title": "the Great Schism",
+      "when": "2026-12-22T02:24:00"
     }
   ],
   "reminders": [
