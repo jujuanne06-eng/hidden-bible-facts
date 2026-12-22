@@ -146,13 +146,13 @@
     "manna-from-heaven",
     "hagar",
     "the-books-of-samuel",
-    "the-great-schism"
+    "the-great-schism",
+    "saint-pauls-cathedral",
+    "ishmael",
+    "saint-clare-of-assisi"
   ],
   "slots": {
     "en": {
-      "2026-12-14 17:00": "the-twelve-days-of-christmas",
-      "2026-12-14 21:30": "the-nicene-creed",
-      "2026-12-14 02:00": "nimrod",
       "2026-12-15 17:00": "the-ten-plagues-of-egypt",
       "2026-12-15 21:30": "saint-jerome",
       "2026-12-15 02:00": "chartres-cathedral",
@@ -173,34 +173,13 @@
       "2026-12-20 02:00": "manna-from-heaven",
       "2026-12-21 17:00": "hagar",
       "2026-12-21 21:30": "the-books-of-samuel",
-      "2026-12-21 02:00": "the-great-schism"
+      "2026-12-21 02:00": "the-great-schism",
+      "2026-12-22 17:00": "saint-pauls-cathedral",
+      "2026-12-22 21:30": "ishmael",
+      "2026-12-22 02:00": "saint-clare-of-assisi"
     }
   },
   "posts": [
-    {
-      "id": "6b1d81d646537320050908f7",
-      "lang": "en",
-      "topic": "the-word-christmas",
-      "title": "the word Christmas",
-      "when": "2026-12-12T18:37:00",
-      "checked": true
-    },
-    {
-      "id": "6b1d8343051201e6e0b7da3e",
-      "lang": "en",
-      "topic": "christmas-carols",
-      "title": "Christmas carols",
-      "when": "2026-12-12T21:48:00",
-      "checked": true
-    },
-    {
-      "id": "6b1d84643ff44300501470ae",
-      "lang": "en",
-      "topic": "the-nativity",
-      "title": "the Nativity",
-      "when": "2026-12-13T01:35:00",
-      "checked": true
-    },
     {
       "id": "6b1ec88fd5e2ff56e800eeb0",
       "lang": "en",
@@ -398,21 +377,45 @@
       "lang": "en",
       "topic": "hagar",
       "title": "Hagar",
-      "when": "2026-12-21T16:36:00"
+      "when": "2026-12-21T16:36:00",
+      "checked": true
     },
     {
       "id": "6b288dc57637b5f580f7637e",
       "lang": "en",
       "topic": "the-books-of-samuel",
       "title": "the Books of Samuel",
-      "when": "2026-12-21T21:33:00"
+      "when": "2026-12-21T21:33:00",
+      "checked": true
     },
     {
       "id": "6b288fb78b946260ead0e2f7",
       "lang": "en",
       "topic": "the-great-schism",
       "title": "the Great Schism",
-      "when": "2026-12-22T02:24:00"
+      "when": "2026-12-22T02:24:00",
+      "checked": true
+    },
+    {
+      "id": "6b29dd72fa4ad47ff2773b4a",
+      "lang": "en",
+      "topic": "saint-pauls-cathedral",
+      "title": "Saint Paul's Cathedral",
+      "when": "2026-12-22T16:52:00"
+    },
+    {
+      "id": "6b29de92c3889ddf6ddc0107",
+      "lang": "en",
+      "topic": "ishmael",
+      "title": "Ishmael",
+      "when": "2026-12-22T21:21:00"
+    },
+    {
+      "id": "6b29e015160c0d3c8976e89f",
+      "lang": "en",
+      "topic": "saint-clare-of-assisi",
+      "title": "Saint Clare of Assisi",
+      "when": "2026-12-23T02:28:00"
     }
   ],
   "reminders": [
