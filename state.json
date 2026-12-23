@@ -149,13 +149,13 @@
     "the-great-schism",
     "saint-pauls-cathedral",
     "ishmael",
-    "saint-clare-of-assisi"
+    "saint-clare-of-assisi",
+    "confession",
+    "the-word-christ",
+    "the-ten-commandments"
   ],
   "slots": {
     "en": {
-      "2026-12-15 17:00": "the-ten-plagues-of-egypt",
-      "2026-12-15 21:30": "saint-jerome",
-      "2026-12-15 02:00": "chartres-cathedral",
       "2026-12-16 17:00": "jericho",
       "2026-12-16 21:30": "abraham",
       "2026-12-16 02:00": "the-desert-fathers",
@@ -176,34 +176,13 @@
       "2026-12-21 02:00": "the-great-schism",
       "2026-12-22 17:00": "saint-pauls-cathedral",
       "2026-12-22 21:30": "ishmael",
-      "2026-12-22 02:00": "saint-clare-of-assisi"
+      "2026-12-22 02:00": "saint-clare-of-assisi",
+      "2026-12-23 17:00": "confession",
+      "2026-12-23 21:30": "the-word-christ",
+      "2026-12-23 02:00": "the-ten-commandments"
     }
   },
   "posts": [
-    {
-      "id": "6b1ec88fd5e2ff56e800eeb0",
-      "lang": "en",
-      "topic": "the-star-of-bethlehem",
-      "title": "the star of Bethlehem",
-      "when": "2026-12-13T17:54:00",
-      "checked": true
-    },
-    {
-      "id": "6b1ec999b8c83f5a6927667a",
-      "lang": "en",
-      "topic": "midnight-mass",
-      "title": "midnight Mass",
-      "when": "2026-12-13T21:30:00",
-      "checked": true
-    },
-    {
-      "id": "6b1ecab59b91d58f71a6c570",
-      "lang": "en",
-      "topic": "christmas",
-      "title": "Christmas",
-      "when": "2026-12-14T02:16:00",
-      "checked": true
-    },
     {
       "id": "6b202cba06da93e8cc342a02",
       "lang": "en",
@@ -401,21 +380,45 @@
       "lang": "en",
       "topic": "saint-pauls-cathedral",
       "title": "Saint Paul's Cathedral",
-      "when": "2026-12-22T16:52:00"
+      "when": "2026-12-22T16:52:00",
+      "checked": true
     },
     {
       "id": "6b29de92c3889ddf6ddc0107",
       "lang": "en",
       "topic": "ishmael",
       "title": "Ishmael",
-      "when": "2026-12-22T21:21:00"
+      "when": "2026-12-22T21:21:00",
+      "checked": true
     },
     {
       "id": "6b29e015160c0d3c8976e89f",
       "lang": "en",
       "topic": "saint-clare-of-assisi",
       "title": "Saint Clare of Assisi",
-      "when": "2026-12-23T02:28:00"
+      "when": "2026-12-23T02:28:00",
+      "checked": true
+    },
+    {
+      "id": "6b2b2fb281fc8685d647f171",
+      "lang": "en",
+      "topic": "confession",
+      "title": "confession",
+      "when": "2026-12-23T17:28:00"
+    },
+    {
+      "id": "6b2b318625dc2cc92d23ebf4",
+      "lang": "en",
+      "topic": "the-word-christ",
+      "title": "the word Christ",
+      "when": "2026-12-23T20:56:00"
+    },
+    {
+      "id": "6b2b33777db23c69a41fd156",
+      "lang": "en",
+      "topic": "the-ten-commandments",
+      "title": "the Ten Commandments",
+      "when": "2026-12-24T01:59:00"
     }
   ],
   "reminders": [
