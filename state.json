@@ -152,13 +152,13 @@
     "saint-clare-of-assisi",
     "confession",
     "the-word-christ",
-    "the-ten-commandments"
+    "the-ten-commandments",
+    "john-the-apostle",
+    "bethany",
+    "lot"
   ],
   "slots": {
     "en": {
-      "2026-12-16 17:00": "jericho",
-      "2026-12-16 21:30": "abraham",
-      "2026-12-16 02:00": "the-desert-fathers",
       "2026-12-17 17:00": "the-book-of-judges",
       "2026-12-17 21:30": "andrew",
       "2026-12-17 02:00": "the-first-passover",
@@ -179,34 +179,13 @@
       "2026-12-22 02:00": "saint-clare-of-assisi",
       "2026-12-23 17:00": "confession",
       "2026-12-23 21:30": "the-word-christ",
-      "2026-12-23 02:00": "the-ten-commandments"
+      "2026-12-23 02:00": "the-ten-commandments",
+      "2026-12-24 17:00": "john-the-apostle",
+      "2026-12-24 21:30": "bethany",
+      "2026-12-24 02:00": "lot"
     }
   },
   "posts": [
-    {
-      "id": "6b202cba06da93e8cc342a02",
-      "lang": "en",
-      "topic": "the-twelve-days-of-christmas",
-      "title": "the twelve days of Christmas",
-      "when": "2026-12-14T19:14:00",
-      "checked": true
-    },
-    {
-      "id": "6b206629ceb589ff7054251e",
-      "lang": "en",
-      "topic": "the-nicene-creed",
-      "title": "the Nicene Creed",
-      "when": "2026-12-14T23:16:00",
-      "checked": true
-    },
-    {
-      "id": "6b206758f8dbe82a19742bc8",
-      "lang": "en",
-      "topic": "nimrod",
-      "title": "Nimrod",
-      "when": "2026-12-15T01:45:00",
-      "checked": true
-    },
     {
       "id": "6b20a1ee2088cb720b22967e",
       "lang": "en",
@@ -404,21 +383,45 @@
       "lang": "en",
       "topic": "confession",
       "title": "confession",
-      "when": "2026-12-23T17:28:00"
+      "when": "2026-12-23T17:28:00",
+      "checked": true
     },
     {
       "id": "6b2b318625dc2cc92d23ebf4",
       "lang": "en",
       "topic": "the-word-christ",
       "title": "the word Christ",
-      "when": "2026-12-23T20:56:00"
+      "when": "2026-12-23T20:56:00",
+      "checked": true
     },
     {
       "id": "6b2b33777db23c69a41fd156",
       "lang": "en",
       "topic": "the-ten-commandments",
       "title": "the Ten Commandments",
-      "when": "2026-12-24T01:59:00"
+      "when": "2026-12-24T01:59:00",
+      "checked": true
+    },
+    {
+      "id": "6b2c81630754ec0c52a7b604",
+      "lang": "en",
+      "topic": "john-the-apostle",
+      "title": "John the Apostle",
+      "when": "2026-12-24T16:56:00"
+    },
+    {
+      "id": "6b2c832be232cea52307faf5",
+      "lang": "en",
+      "topic": "bethany",
+      "title": "Bethany",
+      "when": "2026-12-24T21:04:00"
+    },
+    {
+      "id": "6b2c84f3b2ca0e97927b042e",
+      "lang": "en",
+      "topic": "lot",
+      "title": "Lot",
+      "when": "2026-12-25T01:39:00"
     }
   ],
   "reminders": [
