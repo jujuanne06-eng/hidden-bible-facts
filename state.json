@@ -155,13 +155,13 @@
     "the-ten-commandments",
     "john-the-apostle",
     "bethany",
-    "lot"
+    "lot",
+    "the-books-of-kings",
+    "the-crusades",
+    "saint-ignatius-of-loyola"
   ],
   "slots": {
     "en": {
-      "2026-12-17 17:00": "the-book-of-judges",
-      "2026-12-17 21:30": "andrew",
-      "2026-12-17 02:00": "the-first-passover",
       "2026-12-18 17:00": "saint-ambrose",
       "2026-12-18 21:30": "sarah",
       "2026-12-18 02:00": "milan-cathedral",
@@ -182,34 +182,13 @@
       "2026-12-23 02:00": "the-ten-commandments",
       "2026-12-24 17:00": "john-the-apostle",
       "2026-12-24 21:30": "bethany",
-      "2026-12-24 02:00": "lot"
+      "2026-12-24 02:00": "lot",
+      "2026-12-25 17:00": "the-books-of-kings",
+      "2026-12-25 21:30": "the-crusades",
+      "2026-12-25 02:00": "saint-ignatius-of-loyola"
     }
   },
   "posts": [
-    {
-      "id": "6b20a1ee2088cb720b22967e",
-      "lang": "en",
-      "topic": "the-ten-plagues-of-egypt",
-      "title": "the ten plagues of Egypt",
-      "when": "2026-12-15T16:58:00",
-      "checked": true
-    },
-    {
-      "id": "6b20a30d14be95fac625f3fd",
-      "lang": "en",
-      "topic": "saint-jerome",
-      "title": "Saint Jerome",
-      "when": "2026-12-15T21:56:00",
-      "checked": true
-    },
-    {
-      "id": "6b20a4370ab66869d809f872",
-      "lang": "en",
-      "topic": "chartres-cathedral",
-      "title": "Chartres Cathedral",
-      "when": "2026-12-16T02:17:00",
-      "checked": true
-    },
     {
       "id": "6b21e27d001fc1ebf7e58468",
       "lang": "en",
@@ -407,21 +386,45 @@
       "lang": "en",
       "topic": "john-the-apostle",
       "title": "John the Apostle",
-      "when": "2026-12-24T16:56:00"
+      "when": "2026-12-24T16:56:00",
+      "checked": true
     },
     {
       "id": "6b2c832be232cea52307faf5",
       "lang": "en",
       "topic": "bethany",
       "title": "Bethany",
-      "when": "2026-12-24T21:04:00"
+      "when": "2026-12-24T21:04:00",
+      "checked": true
     },
     {
       "id": "6b2c84f3b2ca0e97927b042e",
       "lang": "en",
       "topic": "lot",
       "title": "Lot",
-      "when": "2026-12-25T01:39:00"
+      "when": "2026-12-25T01:39:00",
+      "checked": true
+    },
+    {
+      "id": "6b2dd24e85307323b6300c7e",
+      "lang": "en",
+      "topic": "the-books-of-kings",
+      "title": "the Books of Kings",
+      "when": "2026-12-25T16:41:00"
+    },
+    {
+      "id": "6b2dd3c25aae9f508a1ce160",
+      "lang": "en",
+      "topic": "the-crusades",
+      "title": "the Crusades",
+      "when": "2026-12-25T21:16:00"
+    },
+    {
+      "id": "6b2dd50491c659663c395260",
+      "lang": "en",
+      "topic": "saint-ignatius-of-loyola",
+      "title": "Saint Ignatius of Loyola",
+      "when": "2026-12-26T02:00:00"
     }
   ],
   "reminders": [
