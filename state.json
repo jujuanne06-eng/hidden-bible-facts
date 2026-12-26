@@ -158,13 +158,13 @@
     "lot",
     "the-books-of-kings",
     "the-crusades",
-    "saint-ignatius-of-loyola"
+    "saint-ignatius-of-loyola",
+    "the-dove",
+    "the-golden-calf",
+    "the-church-of-the-holy-sepulchre"
   ],
   "slots": {
     "en": {
-      "2026-12-18 17:00": "saint-ambrose",
-      "2026-12-18 21:30": "sarah",
-      "2026-12-18 02:00": "milan-cathedral",
       "2026-12-19 17:00": "the-first-monks",
       "2026-12-19 21:30": "the-chi-rho",
       "2026-12-19 02:00": "capernaum",
@@ -185,34 +185,13 @@
       "2026-12-24 02:00": "lot",
       "2026-12-25 17:00": "the-books-of-kings",
       "2026-12-25 21:30": "the-crusades",
-      "2026-12-25 02:00": "saint-ignatius-of-loyola"
+      "2026-12-25 02:00": "saint-ignatius-of-loyola",
+      "2026-12-26 17:00": "the-dove",
+      "2026-12-26 21:30": "the-golden-calf",
+      "2026-12-26 02:00": "the-church-of-the-holy-sepulchre"
     }
   },
   "posts": [
-    {
-      "id": "6b21e27d001fc1ebf7e58468",
-      "lang": "en",
-      "topic": "jericho",
-      "title": "Jericho",
-      "when": "2026-12-16T17:09:00",
-      "checked": true
-    },
-    {
-      "id": "6b21e47b9d9003c333cd997b",
-      "lang": "en",
-      "topic": "abraham",
-      "title": "Abraham",
-      "when": "2026-12-16T21:52:00",
-      "checked": true
-    },
-    {
-      "id": "6b21e689b736c73b5d614a1c",
-      "lang": "en",
-      "topic": "the-desert-fathers",
-      "title": "the Desert Fathers",
-      "when": "2026-12-17T01:50:00",
-      "checked": true
-    },
     {
       "id": "6b2346bc1b4adff9656779e1",
       "lang": "en",
@@ -410,21 +389,45 @@
       "lang": "en",
       "topic": "the-books-of-kings",
       "title": "the Books of Kings",
-      "when": "2026-12-25T16:41:00"
+      "when": "2026-12-25T16:41:00",
+      "checked": true
     },
     {
       "id": "6b2dd3c25aae9f508a1ce160",
       "lang": "en",
       "topic": "the-crusades",
       "title": "the Crusades",
-      "when": "2026-12-25T21:16:00"
+      "when": "2026-12-25T21:16:00",
+      "checked": true
     },
     {
       "id": "6b2dd50491c659663c395260",
       "lang": "en",
       "topic": "saint-ignatius-of-loyola",
       "title": "Saint Ignatius of Loyola",
-      "when": "2026-12-26T02:00:00"
+      "when": "2026-12-26T02:00:00",
+      "checked": true
+    },
+    {
+      "id": "6b2f82b4e7e140f3754b30f8",
+      "lang": "en",
+      "topic": "the-dove",
+      "title": "the dove",
+      "when": "2026-12-26T17:10:00"
+    },
+    {
+      "id": "6b2f84124e641a151a3b6f56",
+      "lang": "en",
+      "topic": "the-golden-calf",
+      "title": "the golden calf",
+      "when": "2026-12-26T21:52:00"
+    },
+    {
+      "id": "6b2f8589377916fe9c31f29b",
+      "lang": "en",
+      "topic": "the-church-of-the-holy-sepulchre",
+      "title": "the Church of the Holy Sepulchre",
+      "when": "2026-12-27T01:33:00"
     }
   ],
   "reminders": [
