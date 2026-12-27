@@ -161,13 +161,13 @@
     "saint-ignatius-of-loyola",
     "the-dove",
     "the-golden-calf",
-    "the-church-of-the-holy-sepulchre"
+    "the-church-of-the-holy-sepulchre",
+    "lots-wife",
+    "philip-the-apostle",
+    "the-mount-of-olives"
   ],
   "slots": {
     "en": {
-      "2026-12-19 17:00": "the-first-monks",
-      "2026-12-19 21:30": "the-chi-rho",
-      "2026-12-19 02:00": "capernaum",
       "2026-12-20 17:00": "james-son-of-zebedee",
       "2026-12-20 21:30": "saint-catherine-of-siena",
       "2026-12-20 02:00": "manna-from-heaven",
@@ -188,34 +188,13 @@
       "2026-12-25 02:00": "saint-ignatius-of-loyola",
       "2026-12-26 17:00": "the-dove",
       "2026-12-26 21:30": "the-golden-calf",
-      "2026-12-26 02:00": "the-church-of-the-holy-sepulchre"
+      "2026-12-26 02:00": "the-church-of-the-holy-sepulchre",
+      "2026-12-27 17:00": "lots-wife",
+      "2026-12-27 21:30": "philip-the-apostle",
+      "2026-12-27 02:00": "the-mount-of-olives"
     }
   },
   "posts": [
-    {
-      "id": "6b2346bc1b4adff9656779e1",
-      "lang": "en",
-      "topic": "the-book-of-judges",
-      "title": "the Book of Judges",
-      "when": "2026-12-17T17:06:00",
-      "checked": true
-    },
-    {
-      "id": "6b2348ab66ddd7814c02bac4",
-      "lang": "en",
-      "topic": "andrew",
-      "title": "Andrew",
-      "when": "2026-12-17T21:11:00",
-      "checked": true
-    },
-    {
-      "id": "6b234a6db17009d715ed3b8c",
-      "lang": "en",
-      "topic": "the-first-passover",
-      "title": "the first Passover",
-      "when": "2026-12-18T01:52:00",
-      "checked": true
-    },
     {
       "id": "6b24976120a94dfac0b76f92",
       "lang": "en",
@@ -413,21 +392,45 @@
       "lang": "en",
       "topic": "the-dove",
       "title": "the dove",
-      "when": "2026-12-26T17:10:00"
+      "when": "2026-12-26T17:10:00",
+      "checked": true
     },
     {
       "id": "6b2f84124e641a151a3b6f56",
       "lang": "en",
       "topic": "the-golden-calf",
       "title": "the golden calf",
-      "when": "2026-12-26T21:52:00"
+      "when": "2026-12-26T21:52:00",
+      "checked": true
     },
     {
       "id": "6b2f8589377916fe9c31f29b",
       "lang": "en",
       "topic": "the-church-of-the-holy-sepulchre",
       "title": "the Church of the Holy Sepulchre",
-      "when": "2026-12-27T01:33:00"
+      "when": "2026-12-27T01:33:00",
+      "checked": true
+    },
+    {
+      "id": "6b3074cf9101e9859ea53a5a",
+      "lang": "en",
+      "topic": "lots-wife",
+      "title": "Lot's wife",
+      "when": "2026-12-27T16:56:00"
+    },
+    {
+      "id": "6b30760f99cb43c7469050c8",
+      "lang": "en",
+      "topic": "philip-the-apostle",
+      "title": "Philip the Apostle",
+      "when": "2026-12-27T21:23:00"
+    },
+    {
+      "id": "6b3077342cf92075ee34f531",
+      "lang": "en",
+      "topic": "the-mount-of-olives",
+      "title": "the Mount of Olives",
+      "when": "2026-12-28T01:28:00"
     }
   ],
   "reminders": [
