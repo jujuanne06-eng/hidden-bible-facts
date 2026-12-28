@@ -164,13 +164,13 @@
     "the-church-of-the-holy-sepulchre",
     "lots-wife",
     "philip-the-apostle",
-    "the-mount-of-olives"
+    "the-mount-of-olives",
+    "the-first-crusade",
+    "saint-francis-xavier",
+    "melchizedek"
   ],
   "slots": {
     "en": {
-      "2026-12-20 17:00": "james-son-of-zebedee",
-      "2026-12-20 21:30": "saint-catherine-of-siena",
-      "2026-12-20 02:00": "manna-from-heaven",
       "2026-12-21 17:00": "hagar",
       "2026-12-21 21:30": "the-books-of-samuel",
       "2026-12-21 02:00": "the-great-schism",
@@ -191,34 +191,13 @@
       "2026-12-26 02:00": "the-church-of-the-holy-sepulchre",
       "2026-12-27 17:00": "lots-wife",
       "2026-12-27 21:30": "philip-the-apostle",
-      "2026-12-27 02:00": "the-mount-of-olives"
+      "2026-12-27 02:00": "the-mount-of-olives",
+      "2026-12-28 17:00": "the-first-crusade",
+      "2026-12-28 21:30": "saint-francis-xavier",
+      "2026-12-28 02:00": "melchizedek"
     }
   },
   "posts": [
-    {
-      "id": "6b24976120a94dfac0b76f92",
-      "lang": "en",
-      "topic": "saint-ambrose",
-      "title": "Saint Ambrose",
-      "when": "2026-12-18T16:49:00",
-      "checked": true
-    },
-    {
-      "id": "6b24988d8c710f913dceff12",
-      "lang": "en",
-      "topic": "sarah",
-      "title": "Sarah",
-      "when": "2026-12-18T21:58:00",
-      "checked": true
-    },
-    {
-      "id": "6b2499e38f5288bd0c2476c0",
-      "lang": "en",
-      "topic": "milan-cathedral",
-      "title": "Milan Cathedral",
-      "when": "2026-12-19T02:19:00",
-      "checked": true
-    },
     {
       "id": "6b263b57df654e7011ffd3f5",
       "lang": "en",
@@ -416,21 +395,45 @@
       "lang": "en",
       "topic": "lots-wife",
       "title": "Lot's wife",
-      "when": "2026-12-27T16:56:00"
+      "when": "2026-12-27T16:56:00",
+      "checked": true
     },
     {
       "id": "6b30760f99cb43c7469050c8",
       "lang": "en",
       "topic": "philip-the-apostle",
       "title": "Philip the Apostle",
-      "when": "2026-12-27T21:23:00"
+      "when": "2026-12-27T21:23:00",
+      "checked": true
     },
     {
       "id": "6b3077342cf92075ee34f531",
       "lang": "en",
       "topic": "the-mount-of-olives",
       "title": "the Mount of Olives",
-      "when": "2026-12-28T01:28:00"
+      "when": "2026-12-28T01:28:00",
+      "checked": true
+    },
+    {
+      "id": "6b31c6d7f8ab69ba88e51e5b",
+      "lang": "en",
+      "topic": "the-first-crusade",
+      "title": "the First Crusade",
+      "when": "2026-12-28T17:18:00"
+    },
+    {
+      "id": "6b31c81cfcb91f9096a9a562",
+      "lang": "en",
+      "topic": "saint-francis-xavier",
+      "title": "Saint Francis Xavier",
+      "when": "2026-12-28T21:07:00"
+    },
+    {
+      "id": "6b31c9625ee6081a10f88fa3",
+      "lang": "en",
+      "topic": "melchizedek",
+      "title": "Melchizedek",
+      "when": "2026-12-29T01:55:00"
     }
   ],
   "reminders": [
