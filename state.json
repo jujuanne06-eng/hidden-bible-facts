@@ -167,13 +167,13 @@
     "the-mount-of-olives",
     "the-first-crusade",
     "saint-francis-xavier",
-    "melchizedek"
+    "melchizedek",
+    "the-books-of-chronicles",
+    "the-day-the-sun-stood-still",
+    "the-church-of-the-nativity"
   ],
   "slots": {
     "en": {
-      "2026-12-21 17:00": "hagar",
-      "2026-12-21 21:30": "the-books-of-samuel",
-      "2026-12-21 02:00": "the-great-schism",
       "2026-12-22 17:00": "saint-pauls-cathedral",
       "2026-12-22 21:30": "ishmael",
       "2026-12-22 02:00": "saint-clare-of-assisi",
@@ -194,34 +194,13 @@
       "2026-12-27 02:00": "the-mount-of-olives",
       "2026-12-28 17:00": "the-first-crusade",
       "2026-12-28 21:30": "saint-francis-xavier",
-      "2026-12-28 02:00": "melchizedek"
+      "2026-12-28 02:00": "melchizedek",
+      "2026-12-29 17:00": "the-books-of-chronicles",
+      "2026-12-29 21:30": "the-day-the-sun-stood-still",
+      "2026-12-29 02:00": "the-church-of-the-nativity"
     }
   },
   "posts": [
-    {
-      "id": "6b263b57df654e7011ffd3f5",
-      "lang": "en",
-      "topic": "the-first-monks",
-      "title": "the first monks",
-      "when": "2026-12-19T16:47:00",
-      "checked": true
-    },
-    {
-      "id": "6b263c9cdf654e7011ffd6d3",
-      "lang": "en",
-      "topic": "the-chi-rho",
-      "title": "the Chi Rho",
-      "when": "2026-12-19T22:05:00",
-      "checked": true
-    },
-    {
-      "id": "6b263dd1df654e7011ffda31",
-      "lang": "en",
-      "topic": "capernaum",
-      "title": "Capernaum",
-      "when": "2026-12-20T02:03:00",
-      "checked": true
-    },
     {
       "id": "6b2794eb6a46ee7cfd9da523",
       "lang": "en",
@@ -419,21 +398,45 @@
       "lang": "en",
       "topic": "the-first-crusade",
       "title": "the First Crusade",
-      "when": "2026-12-28T17:18:00"
+      "when": "2026-12-28T17:18:00",
+      "checked": true
     },
     {
       "id": "6b31c81cfcb91f9096a9a562",
       "lang": "en",
       "topic": "saint-francis-xavier",
       "title": "Saint Francis Xavier",
-      "when": "2026-12-28T21:07:00"
+      "when": "2026-12-28T21:07:00",
+      "checked": true
     },
     {
       "id": "6b31c9625ee6081a10f88fa3",
       "lang": "en",
       "topic": "melchizedek",
       "title": "Melchizedek",
-      "when": "2026-12-29T01:55:00"
+      "when": "2026-12-29T01:55:00",
+      "checked": true
+    },
+    {
+      "id": "6b3318a30c564a27ffd739df",
+      "lang": "en",
+      "topic": "the-books-of-chronicles",
+      "title": "the Books of Chronicles",
+      "when": "2026-12-29T17:09:00"
+    },
+    {
+      "id": "6b331a5e5d26e95d239adc0b",
+      "lang": "en",
+      "topic": "the-day-the-sun-stood-still",
+      "title": "the day the sun stood still",
+      "when": "2026-12-29T21:48:00"
+    },
+    {
+      "id": "6b331c08a7f5720ae605ddb8",
+      "lang": "en",
+      "topic": "the-church-of-the-nativity",
+      "title": "the Church of the Nativity",
+      "when": "2026-12-30T01:47:00"
     }
   ],
   "reminders": [
