@@ -170,13 +170,13 @@
     "melchizedek",
     "the-books-of-chronicles",
     "the-day-the-sun-stood-still",
-    "the-church-of-the-nativity"
+    "the-church-of-the-nativity",
+    "bartholomew",
+    "saint-therese-of-lisieux",
+    "the-childrens-crusade"
   ],
   "slots": {
     "en": {
-      "2026-12-22 17:00": "saint-pauls-cathedral",
-      "2026-12-22 21:30": "ishmael",
-      "2026-12-22 02:00": "saint-clare-of-assisi",
       "2026-12-23 17:00": "confession",
       "2026-12-23 21:30": "the-word-christ",
       "2026-12-23 02:00": "the-ten-commandments",
@@ -197,34 +197,13 @@
       "2026-12-28 02:00": "melchizedek",
       "2026-12-29 17:00": "the-books-of-chronicles",
       "2026-12-29 21:30": "the-day-the-sun-stood-still",
-      "2026-12-29 02:00": "the-church-of-the-nativity"
+      "2026-12-29 02:00": "the-church-of-the-nativity",
+      "2026-12-30 17:00": "bartholomew",
+      "2026-12-30 21:30": "saint-therese-of-lisieux",
+      "2026-12-30 02:00": "the-childrens-crusade"
     }
   },
   "posts": [
-    {
-      "id": "6b2794eb6a46ee7cfd9da523",
-      "lang": "en",
-      "topic": "james-son-of-zebedee",
-      "title": "James son of Zebedee",
-      "when": "2026-12-20T16:58:00",
-      "checked": true
-    },
-    {
-      "id": "6b2796470c53492b2129949a",
-      "lang": "en",
-      "topic": "saint-catherine-of-siena",
-      "title": "Saint Catherine of Siena",
-      "when": "2026-12-20T22:01:00",
-      "checked": true
-    },
-    {
-      "id": "6b279795e9d4bab29d286494",
-      "lang": "en",
-      "topic": "manna-from-heaven",
-      "title": "manna from heaven",
-      "when": "2026-12-21T01:40:00",
-      "checked": true
-    },
     {
       "id": "6b288c4c5bda0cc739af5829",
       "lang": "en",
@@ -422,21 +401,45 @@
       "lang": "en",
       "topic": "the-books-of-chronicles",
       "title": "the Books of Chronicles",
-      "when": "2026-12-29T17:09:00"
+      "when": "2026-12-29T17:09:00",
+      "checked": true
     },
     {
       "id": "6b331a5e5d26e95d239adc0b",
       "lang": "en",
       "topic": "the-day-the-sun-stood-still",
       "title": "the day the sun stood still",
-      "when": "2026-12-29T21:48:00"
+      "when": "2026-12-29T21:48:00",
+      "checked": true
     },
     {
       "id": "6b331c08a7f5720ae605ddb8",
       "lang": "en",
       "topic": "the-church-of-the-nativity",
       "title": "the Church of the Nativity",
-      "when": "2026-12-30T01:47:00"
+      "when": "2026-12-30T01:47:00",
+      "checked": true
+    },
+    {
+      "id": "6b3469a28bd07ff3da45e303",
+      "lang": "en",
+      "topic": "bartholomew",
+      "title": "Bartholomew",
+      "when": "2026-12-30T16:38:00"
+    },
+    {
+      "id": "6b346b42d659bf9429665b85",
+      "lang": "en",
+      "topic": "saint-therese-of-lisieux",
+      "title": "Saint Therese of Lisieux",
+      "when": "2026-12-30T22:03:00"
+    },
+    {
+      "id": "6b346c6d5683fd239562ec39",
+      "lang": "en",
+      "topic": "the-childrens-crusade",
+      "title": "the Children's Crusade",
+      "when": "2026-12-31T01:48:00"
     }
   ],
   "reminders": [
