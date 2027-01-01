@@ -176,13 +176,13 @@
     "the-childrens-crusade",
     "isaac",
     "solomons-temple",
-    "the-lamb-of-god"
+    "the-lamb-of-god",
+    "david-and-goliath",
+    "the-book-of-psalms",
+    "rebekah"
   ],
   "slots": {
     "en": {
-      "2026-12-24 17:00": "john-the-apostle",
-      "2026-12-24 21:30": "bethany",
-      "2026-12-24 02:00": "lot",
       "2026-12-25 17:00": "the-books-of-kings",
       "2026-12-25 21:30": "the-crusades",
       "2026-12-25 02:00": "saint-ignatius-of-loyola",
@@ -203,34 +203,13 @@
       "2026-12-30 02:00": "the-childrens-crusade",
       "2026-12-31 17:00": "isaac",
       "2026-12-31 21:30": "solomons-temple",
-      "2026-12-31 02:00": "the-lamb-of-god"
+      "2026-12-31 02:00": "the-lamb-of-god",
+      "2027-01-01 17:00": "david-and-goliath",
+      "2027-01-01 21:30": "the-book-of-psalms",
+      "2027-01-01 02:00": "rebekah"
     }
   },
   "posts": [
-    {
-      "id": "6b29dd72fa4ad47ff2773b4a",
-      "lang": "en",
-      "topic": "saint-pauls-cathedral",
-      "title": "Saint Paul's Cathedral",
-      "when": "2026-12-22T16:52:00",
-      "checked": true
-    },
-    {
-      "id": "6b29de92c3889ddf6ddc0107",
-      "lang": "en",
-      "topic": "ishmael",
-      "title": "Ishmael",
-      "when": "2026-12-22T21:21:00",
-      "checked": true
-    },
-    {
-      "id": "6b29e015160c0d3c8976e89f",
-      "lang": "en",
-      "topic": "saint-clare-of-assisi",
-      "title": "Saint Clare of Assisi",
-      "when": "2026-12-23T02:28:00",
-      "checked": true
-    },
     {
       "id": "6b2b2fb281fc8685d647f171",
       "lang": "en",
@@ -428,21 +407,45 @@
       "lang": "en",
       "topic": "isaac",
       "title": "Isaac",
-      "when": "2026-12-31T16:31:00"
+      "when": "2026-12-31T16:31:00",
+      "checked": true
     },
     {
       "id": "6b35bc58dca5a4f2dde6b9dc",
       "lang": "en",
       "topic": "solomons-temple",
       "title": "Solomon's Temple",
-      "when": "2026-12-31T21:03:00"
+      "when": "2026-12-31T21:03:00",
+      "checked": true
     },
     {
       "id": "6b35bda7366138ddcccabf13",
       "lang": "en",
       "topic": "the-lamb-of-god",
       "title": "the Lamb of God",
-      "when": "2027-01-01T01:30:00"
+      "when": "2027-01-01T01:30:00",
+      "checked": true
+    },
+    {
+      "id": "6b370d1553dd9a8353bae10e",
+      "lang": "en",
+      "topic": "david-and-goliath",
+      "title": "David and Goliath",
+      "when": "2027-01-01T17:18:00"
+    },
+    {
+      "id": "6b370eb0f9ddb4da96ea31cd",
+      "lang": "en",
+      "topic": "the-book-of-psalms",
+      "title": "the Book of Psalms",
+      "when": "2027-01-01T21:50:00"
+    },
+    {
+      "id": "6b3710bf95f81ba048976da6",
+      "lang": "en",
+      "topic": "rebekah",
+      "title": "Rebekah",
+      "when": "2027-01-02T02:20:00"
     }
   ],
   "reminders": [
